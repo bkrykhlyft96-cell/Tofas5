@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="transparentSkybridgeBackground desktopSkybridge light" data-theme="light" style="color-scheme: light; --safe-area-inset-top: 0px; --safe-area-inset-bottom: 0px; --safe-area-inset-left: 0px; --safe-area-inset-right: 0px;"><head><style>@layer sandbox-defaults{html,body,#root{margin:0;padding:0}}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان توفاس 5 - إعداد مستر بكري خليفة</title>
+    <!-- تحميل مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script><style>html, body, #root {
+      margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+      
+    }
+html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif!important}button,input,textarea,select{font-family:inherit}html{background-color:transparent}html.chatgptOled.dark,html.mobileSkybridge.dark{background-color:#000}@supports (font: -apple-system-body){html.mobileSkybridge{font:-apple-system-body}}html.desktopSkybridge.dark{background-color:#1e1e1e}html.transparentSkybridgeBackground,html.transparentSkybridgeBackground.dark{background-color:transparent}html.androidSkybridge,html.androidSkybridge body,html.androidSkybridge *{-webkit-tap-highlight-color:rgba(255,255,255,0)}html.androidSkybridge *::selection,html.androidSkybridge *::-moz-selection{background:#fff0;color:inherit}</style>
+    <!-- تحميل خطوط جوجل: Cairo للنصوص العربية و Fira Code للأكواد البرمجية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;family=Fira+Code:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#000066',
+                            800: '#0a192f',
+                            700: '#112240',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات مخصصة للأكواد البرمجية لضمان عدم تداخل علامات الترقيم العربية */
+        .code-block {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Fira Code', monospace;
+            unicode-bidi: isolate;
+            white-space: pre-wrap;
+            word-break: break-word;
+            line-height: 1.6;
+        }
+
+        /* تنسيق مربع المخرجات */
+        .output-box {
+            direction: rtl;
+            text-align: right;
+            font-family: 'Cairo', 'Fira Code', sans-serif;
+            white-space: pre-wrap;
+            line-height: 1.7;
+        }
+
+        /* تأثير نبض للمؤقت في آخر 5 دقائق */
+        @keyframes urgentPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+        .timer-urgent {
+            animation: urgentPulse 1s infinite ease-in-out;
+        }
+
+        /* زخرفة إطار شهادة التقدير */
+        .certificate-border {
+            background: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
+            border: 12px solid #0a192f;
+            box-shadow: inset 0 0 0 4px #d97706, inset 0 0 0 8px #ffffff, inset 0 0 0 10px #0a192f;
+            position: relative;
+        }
+
+        /* إعدادات الطباعة لطباعة الشهادة فقط بشكل أفقي Landscape */
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 0.5cm;
+            }
+            body * {
+                visibility: hidden;
+            }
+            #certificate-print-area, #certificate-print-area * {
+                visibility: visible;
+            }
+            #certificate-print-area {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 20px;
+                display: flex !important;
+                align-items: center;
+                justify-content: center;
+                background: white !important;
+                z-index: 99999;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Cairo, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:Fira Code, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-10{bottom:-2.5rem}.-left-10{left:-2.5rem}.-right-10{right:-2.5rem}.-top-10{top:-2.5rem}.top-0{top:0px}.top-24{top:6rem}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-4{margin-top:1rem;margin-bottom:1rem}.my-auto{margin-top:auto;margin-bottom:auto}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-4{margin-top:1rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2\.5{height:0.625rem}.h-20{height:5rem}.h-3\.5{height:0.875rem}.h-36{height:9rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-\[92vh\]{max-height:92vh}.min-h-screen{min-height:100vh}.w-14{width:3.5rem}.w-16{width:4rem}.w-2\.5{width:0.625rem}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-32{width:8rem}.w-36{width:9rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.w-px{width:1px}.min-w-\[280px\]{min-width:280px}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-\[-8deg\]{--tw-rotate:-8deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-x-3{column-gap:0.75rem}.gap-y-1{row-gap:0.25rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-y-2{border-top-width:2px;border-bottom-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-double{border-style:double}.border-amber-200\/80{border-color:rgb(253 230 138 / 0.8)}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-amber-300\/70{border-color:rgb(252 211 77 / 0.7)}.border-amber-400\/30{border-color:rgb(251 191 36 / 0.3)}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-amber-400\/70{border-color:rgb(251 191 36 / 0.7)}.border-amber-500\/80{border-color:rgb(245 158 11 / 0.8)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-300{--tw-border-opacity:1;border-color:rgb(165 180 252 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-rose-400\/40{border-color:rgb(251 113 133 / 0.4)}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252 / var(--tw-border-opacity, 1))}.border-sky-400\/30{border-color:rgb(56 189 248 / 0.3)}.border-sky-400\/50{border-color:rgb(56 189 248 / 0.5)}.border-sky-800{--tw-border-opacity:1;border-color:rgb(7 89 133 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-400\/20{background-color:rgb(251 191 36 / 0.2)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/50{background-color:rgb(255 251 235 / 0.5)}.bg-amber-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-navy-800{--tw-bg-opacity:1;background-color:rgb(10 25 47 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(0 0 102 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-sky-800{--tw-bg-opacity:1;background-color:rgb(7 89 133 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-navy-900{--tw-gradient-from:#000066 var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 102 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-transparent{--tw-gradient-from:transparent var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-amber-500{--tw-gradient-to:rgb(245 158 11 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f59e0b var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-navy-800{--tw-gradient-to:rgb(10 25 47 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0a192f var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-600{--tw-gradient-to:#d97706 var(--tw-gradient-to-position)}.to-sky-700{--tw-gradient-to:#0369a1 var(--tw-gradient-to-position)}.to-sky-800{--tw-gradient-to:#075985 var(--tw-gradient-to-position)}.to-sky-900{--tw-gradient-to:#0c4a6e var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:Fira Code, monospace}.font-sans{font-family:Cairo, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(0 0 102 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.accent-emerald-600{accent-color:#059669}.accent-sky-600{accent-color:#0284c7}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-sky-300{--tw-ring-opacity:1;--tw-ring-color:rgb(125 211 252 / var(--tw-ring-opacity, 1))}.blur-2xl{--tw-blur:blur(40px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-sky-200 *::selection{--tw-bg-opacity:1;background-color:rgb(186 230 253 / var(--tw-bg-opacity, 1))}.selection\:text-navy-900 *::selection{--tw-text-opacity:1;color:rgb(0 0 102 / var(--tw-text-opacity, 1))}.selection\:bg-sky-200::selection{--tw-bg-opacity:1;background-color:rgb(186 230 253 / var(--tw-bg-opacity, 1))}.selection\:text-navy-900::selection{--tw-text-opacity:1;color:rgb(0 0 102 / var(--tw-text-opacity, 1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:from-amber-600:hover{--tw-gradient-from:#d97706 var(--tw-gradient-from-position);--tw-gradient-to:rgb(217 119 6 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-navy-800:hover{--tw-gradient-from:#0a192f var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 25 47 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-700:hover{--tw-gradient-to:#b45309 var(--tw-gradient-to-position)}.hover\:to-sky-600:hover{--tw-gradient-to:#0284c7 var(--tw-gradient-to-position)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-sky-600:focus{--tw-border-opacity:1;border-color:rgb(2 132 199 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-sky-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(186 230 253 / var(--tw-ring-opacity, 1))}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-40:disabled{opacity:0.4}@media (min-width: 640px){.sm\:block{display:block}.sm\:inline{display:inline}.sm\:h-24{height:6rem}.sm\:w-2\/3{width:66.666667%}.sm\:w-24{width:6rem}.sm\:min-w-\[420px\]{min-width:420px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:inline-block{display:inline-block}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}}@media (min-width: 1024px){.lg\:w-\[30\%\]{width:30%}.lg\:w-\[70\%\]{width:70%}.lg\:flex-row{flex-direction:row}}</style></head>
+<body class="bg-slate-100 text-slate-800 font-sans min-h-screen flex flex-col selection:bg-sky-200 selection:text-navy-900">
+
+    <!-- ==================== 1. شاشة البداية (تسجيل بيانات الطالبة) ==================== -->
+    <div id="start-screen" class="flex-grow flex items-center justify-center p-4 sm:p-6">
+        <div class="max-w-xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200 transition-all duration-300">
+            <!-- رأس البطاقة -->
+            <div class="bg-gradient-to-l from-navy-900 via-navy-800 to-sky-900 p-8 text-white text-center relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 w-36 h-36 bg-sky-500/20 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-10 -right-10 w-36 h-36 bg-amber-400/20 rounded-full blur-2xl"></div>
+                
+                <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 mb-4 shadow-lg">
+                    <!-- أيقونة البرمجة والذكاء الاصطناعي -->
+                    <svg class="w-9 h-9 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                    </svg>
+                </div>
+                
+                <h1 class="text-3xl sm:text-4xl font-black tracking-tight mb-2 text-white">امتحان توفاس 5</h1>
+                <p class="text-sky-200 font-bold text-base sm:text-lg mb-3">إعداد مستر بكري خليفة</p>
+                <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full px-4 py-1 text-xs sm:text-sm font-semibold">
+                    الصف الأول - جميع التخصصات (برمجة وذكاء اصطناعي)
+                </span>
+            </div>
+
+            <!-- نموذج تسجيل البيانات -->
+            <div class="p-6 sm:p-8 space-y-5">
+                <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4 flex items-start gap-3 text-sm text-sky-900">
+                    <svg class="w-6 h-6 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <div>
+                        <p class="font-bold mb-1">تعليمات هامة قبل البدء:</p>
+                        <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
+                            <li>عدد الأسئلة: <strong id="start-total-q">20 سؤالاً</strong> اختيار من متعدد في أساسيات البرمجة.</li>
+                            <li>مدة الامتحان: <strong>40 دقيقة</strong> يبدأ احتسابها فور الضغط على زر البدء.</li>
+                            <li>تحصل الطالبة المتفوقة (أكثر من 80%) على <strong>شهادة تقدير</strong> فورية قابلة للطباعة.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- رسالة تنبيه في حال نقص البيانات -->
+                <div id="validation-alert" class="hidden bg-rose-50 border border-rose-300 text-rose-700 px-4 py-3 rounded-xl text-sm font-bold flex items-center gap-2 transition-all">
+                    <svg class="w-5 h-5 shrink-0 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                    </svg>
+                    <span id="validation-text">يرجى إكمال جميع البيانات المطلوبة (الاسم، الفصل، التخصص) قبل بدء الامتحان!</span>
+                </div>
+
+                <form id="student-form" class="space-y-4" onsubmit="startExam(event); return false;">
+                    <!-- اسم الطالبة -->
+                    <div>
+                        <label for="student-name" class="block text-sm font-bold text-slate-700 mb-1.5">اسم الطالبة رباعياً <span class="text-rose-500">*</span></label>
+                        <div class="relative">
+                            <input type="text" id="student-name" placeholder="اكتبي اسمك الكامل هنا..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none transition text-slate-800 font-semibold bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- الفصل -->
+                        <div>
+                            <label for="student-class" class="block text-sm font-bold text-slate-700 mb-1.5">الفصل الدراسي <span class="text-rose-500">*</span></label>
+                            <input type="text" id="student-class" list="class-suggestions" placeholder="مثال: 1/1 أو أولى أول" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none transition text-slate-800 font-semibold bg-slate-50 focus:bg-white">
+                            <datalist id="class-suggestions">
+                                <option value="1 / 1">
+                                </option><option value="1 / 2">
+                                </option><option value="1 / 3">
+                                </option><option value="1 / 4">
+                                </option><option value="1 / 5">
+                            </option></datalist>
+                        </div>
+
+                        <!-- التخصص -->
+                        <div>
+                            <label for="student-major" class="block text-sm font-bold text-slate-700 mb-1.5">التخصص <span class="text-rose-500">*</span></label>
+                            <input type="text" id="student-major" list="major-suggestions" placeholder="اختر أو اكتب التخصص..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none transition text-slate-800 font-semibold bg-slate-50 focus:bg-white">
+                            <datalist id="major-suggestions">
+                                <option value="برمجة وذكاء اصطناعي">
+                                </option><option value="تكنولوجيا المعلومات">
+                                </option><option value="عام - الصف الأول">
+                                </option><option value="حاسبات وشبكات">
+                            </option></datalist>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full mt-4 bg-gradient-to-l from-navy-900 to-sky-700 hover:from-navy-800 hover:to-sky-600 text-white font-extrabold text-lg py-3.5 px-6 rounded-xl shadow-lg hover:shadow-xl transform active:scale-[0.99] transition flex items-center justify-center gap-2 cursor-pointer">
+                        <span>ابدأ الامتحان الآن</span>
+                        <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </button>
+                </form>
+
+                <!-- زر وضع المعلم لتعديل الأسئلة في شاشة البداية -->
+                <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                    <button type="button" onclick="openEditorModal(0)" class="w-full py-2.5 px-4 rounded-xl border-2 border-amber-400/70 bg-amber-50 hover:bg-amber-100 text-amber-900 font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                        </svg>
+                        <span>تعديل الأسئلة والاختيارات (وضع المعلم)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. واجهة الامتحان الرئيسية ==================== -->
+    <div id="exam-screen" class="hidden flex-col min-h-screen">
+        <!-- الشريط العلوي الثابت -->
+        <header class="sticky top-0 z-30 bg-navy-900 text-white shadow-lg border-b border-sky-800">
+            <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+                <!-- عنوان الامتحان وبيانات الطالبة -->
+                <div class="flex items-center gap-3">
+                    <div class="bg-sky-500/20 p-2 rounded-xl border border-sky-400/30 hidden sm:block">
+                        <svg class="w-6 h-6 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h2 class="font-extrabold text-base sm:text-lg text-white">امتحان توفاس 5</h2>
+                            <span class="text-xs bg-sky-800 text-sky-200 px-2 py-0.5 rounded-md hidden md:inline-block">مستر بكري خليفة</span>
+                        </div>
+                        <div class="text-xs text-slate-300 flex flex-wrap items-center gap-x-3 gap-y-1 mt-0.5">
+                            <span>👤 <strong id="header-name" class="text-white"></strong></span>
+                            <span>🏫 الفصل: <strong id="header-class" class="text-sky-300"></strong></span>
+                            <span class="hidden sm:inline">💻 التخصص: <strong id="header-major" class="text-amber-300"></strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- المؤقت التنازلي (40 دقيقة) -->
+                <div id="timer-container" class="flex items-center gap-2.5 bg-navy-800 border-2 border-sky-400/50 px-4 py-2 rounded-2xl shadow-inner transition-colors duration-300">
+                    <svg id="timer-icon" class="w-6 h-6 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <div class="text-left">
+                        <span class="block text-[10px] text-slate-300 leading-none mb-0.5">الوقت المتبقي</span>
+                        <span id="timer-display" class="font-mono font-bold text-xl sm:text-2xl tracking-wider text-white">40:00</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- محتوى الامتحان (تقسيم 70% للسؤال و 30% للوحة المفاتيح الجانبية) -->
+        <main class="flex-grow max-w-7xl w-full mx-auto p-4 sm:p-6">
+            <div class="flex flex-col lg:flex-row gap-6 items-start">
+                
+                <!-- القسم الأيمن: منطقة عرض السؤال (70% على الشاشات الكبيرة) -->
+                <div class="w-full lg:w-[70%] bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden flex flex-col">
+                    <!-- رأس السؤال -->
+                    <div class="bg-navy-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-sky-500 text-white font-extrabold px-3.5 py-1 rounded-xl text-sm shadow">
+                                سؤال <span id="current-q-num">1</span> من <span id="total-q-num">20</span>
+                            </span>
+                            <h3 id="question-prompt" class="font-bold text-base sm:text-lg text-white">حدد البرنامج الذي يقوم بإخراج ما يلي:</h3>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="openEditorModal(currentQuestionIndex)" title="تعديل صيغة السؤال أو الاختيارات" class="text-xs px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-200 font-bold flex items-center gap-1.5 transition cursor-pointer">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                                </svg>
+                                <span>تعديل السؤال الحالي</span>
+                            </button>
+                            <span id="q-status-badge" class="text-xs px-3 py-1 rounded-full bg-slate-700 text-slate-300 font-semibold">
+                                غير مجاب
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- جسم السؤال والمخرجات المطلوبة أو الكود البرمجي -->
+                    <div class="p-6 space-y-6">
+                        <!-- مربع المخرجات المطلوبة أو الكود البرمجي -->
+                        <div id="expected-output-wrapper" class="hidden bg-slate-50 border-2 border-slate-200 rounded-2xl p-4 sm:p-5 shadow-inner">
+                            <div class="flex items-center justify-between mb-2 border-b border-slate-200 pb-2">
+                                <span class="text-xs font-bold text-slate-500 flex items-center gap-1.5">
+                                    <span id="box-indicator-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>
+                                    <span id="box-header-label">شاشة المخرجات المطلوبة (Output)</span>
+                                </span>
+                            </div>
+                            <div id="expected-output-text" class="output-box bg-white p-4 rounded-xl border border-slate-200 text-slate-900 font-bold text-base sm:text-lg shadow-xs"></div>
+                        </div>
+
+                        <!-- شبكة الخيارات البرمجية (2x2 على الشاشات المتوسطة والكبيرة) -->
+                        <div id="options-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- يتم توليد بطاقات الخيارات برمجياً هنا -->
+                        </div>
+                    </div>
+
+                    <!-- أزرار التنقل السفلية -->
+                    <div class="bg-slate-50 border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3 mt-auto">
+                        <div class="flex items-center gap-3">
+                            <button id="prev-btn" onclick="prevQuestion()" class="px-5 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed transition flex items-center gap-2 shadow-xs cursor-pointer">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                                <span>السابق</span>
+                            </button>
+
+                            <button id="next-btn" onclick="nextQuestion()" class="px-6 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-sky-600 hover:bg-sky-700 text-white disabled:opacity-40 disabled:cursor-not-allowed transition flex items-center gap-2 shadow-sm cursor-pointer">
+                                <span>التالي</span>
+                                <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <button onclick="openSubmitModal()" class="px-6 py-2.5 rounded-xl font-extrabold text-sm sm:text-base bg-emerald-600 hover:bg-emerald-700 text-white shadow-md hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>تسليم الامتحان</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- القسم الأيسر: لوحة مفاتيح الأسئلة الجانبية (30% على الشاشات الكبيرة) -->
+                <aside class="w-full lg:w-[30%] bg-white rounded-3xl shadow-md border border-slate-200 p-5 sticky top-24">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
+                        <h3 class="font-extrabold text-navy-900 text-base flex items-center gap-2">
+                            <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                            </svg>
+                            لوحة التنقل بين الأسئلة
+                        </h3>
+                    </div>
+
+                    <!-- إحصائية الأسئلة المجابة والمتبقية -->
+                    <div class="grid grid-cols-2 gap-2.5 mb-5">
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 text-center">
+                            <span class="block text-xs text-emerald-700 font-bold">تمت الإجابة</span>
+                            <span id="answered-count" class="text-2xl font-black text-emerald-600">0</span>
+                            <span class="text-xs text-emerald-600 font-semibold">/ <span id="nav-total-q">20</span></span>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-center">
+                            <span class="block text-xs text-slate-600 font-bold">متبقي</span>
+                            <span id="remaining-count" class="text-2xl font-black text-slate-700">20</span>
+                            <span class="text-xs text-slate-500 font-semibold">سؤال</span>
+                        </div>
+                    </div>
+
+                    <!-- شبكة أزرار الأسئلة -->
+                    <div id="navigator-grid" class="grid grid-cols-5 gap-2.5 mb-5">
+                        <!-- يتم توليد الأزرار برمجياً -->
+                    </div>
+
+                    <!-- دليل الألوان -->
+                    <div class="border-t border-slate-100 pt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 font-semibold">
+                        <div class="flex items-center gap-1.5">
+                            <span class="w-3.5 h-3.5 rounded-md bg-sky-600 ring-2 ring-sky-300 inline-block"></span>
+                            <span>الحالي</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="w-3.5 h-3.5 rounded-md bg-emerald-500 inline-block"></span>
+                            <span>مُجاب</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="w-3.5 h-3.5 rounded-md bg-slate-200 inline-block"></span>
+                            <span>غير مُجاب</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <!-- ==================== 3. نافذة تأكيد التسليم (Modal) ==================== -->
+    <div id="submit-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 transform transition-all">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            
+            <h3 class="text-xl font-black text-center text-navy-900 mb-2">تأكيد تسليم الامتحان</h3>
+            <p class="text-center text-slate-600 text-sm mb-5 leading-relaxed">
+                هل أنتِ متأكدة من أنكِ تريدين إرسال الإجابات وإنهاء الامتحان؟ لن تتمكني من تعديل إجاباتكِ بعد التسليم.
+            </p>
+
+            <!-- ملخص الإجابات داخل النافذة -->
+            <div class="bg-slate-50 rounded-2xl p-4 mb-6 border border-slate-200 space-y-2 text-sm">
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-600 font-semibold">الأسئلة التي تمت الإجابة عليها:</span>
+                    <span id="modal-answered" class="font-extrabold text-emerald-600">0 من 20</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-600 font-semibold">الأسئلة المتبقية (بدون إجابة):</span>
+                    <span id="modal-unanswered" class="font-extrabold text-rose-600">20</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button onclick="finalizeExam(false)" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-xl shadow transition cursor-pointer">
+                    متابعة (إرسال الامتحان)
+                </button>
+                <button onclick="closeSubmitModal()" class="flex-1 bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold py-3 px-4 rounded-xl transition cursor-pointer">
+                    إلغاء (العودة للمراجعة)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 4. شاشة النتيجة وشهادة التقدير ==================== -->
+    <div id="result-screen" class="hidden flex-grow max-w-5xl w-full mx-auto p-4 sm:p-8 space-y-8">
+        <!-- بطاقة النتيجة الرئيسية -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            <div class="bg-gradient-to-l from-navy-900 via-navy-800 to-sky-900 p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <span id="auto-submit-badge" class="hidden inline-block bg-rose-500/20 border border-rose-400/40 text-rose-200 text-xs font-bold px-3 py-1 rounded-full mb-2">
+                        ⏱️ تم تسليم الامتحان تلقائياً لانتهاء الوقت المحدد (40 دقيقة)
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-black mb-1">نتيجة امتحان توفاس 5</h2>
+                    <p class="text-sky-200 text-sm sm:text-base font-semibold">
+                        الطالبة: <strong id="res-name" class="text-white"></strong> |
+                        الفصل: <strong id="res-class" class="text-sky-300"></strong> |
+                        التخصص: <strong id="res-major" class="text-amber-300"></strong>
+                    </p>
+                </div>
+
+                <!-- دائرة النسبة المئوية -->
+                <div class="flex items-center gap-4 bg-white/10 backdrop-blur-md border border-white/20 px-6 py-4 rounded-2xl shrink-0">
+                    <div class="text-center">
+                        <span class="block text-xs text-sky-200 font-bold">الدرجة</span>
+                        <span id="res-score" class="text-2xl sm:text-3xl font-black text-white">0 / 20</span>
+                    </div>
+                    <div class="h-10 w-px bg-white/20"></div>
+                    <div class="text-center">
+                        <span class="block text-xs text-amber-200 font-bold">النسبة المئوية</span>
+                        <span id="res-percentage" class="text-2xl sm:text-3xl font-black text-amber-300">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8">
+                <!-- رسالة التقدير للطالبة -->
+                <div id="result-message-box" class="rounded-2xl p-5 mb-6 border flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div id="result-message-content"></div>
+                    <button id="print-cert-btn" onclick="window.print()" class="hidden shrink-0 bg-gradient-to-l from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white font-extrabold px-6 py-3 rounded-xl shadow-lg hover:shadow-xl transition flex items-center gap-2 cursor-pointer">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                        </svg>
+                        <span>طباعة شهادة التقدير</span>
+                    </button>
+                </div>
+
+                <!-- أزرار إضافية بعد النتيجة -->
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <button onclick="toggleReviewSection()" class="px-5 py-2.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 font-bold text-sm transition flex items-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                        </svg>
+                        <span id="review-toggle-text">عرض مراجعة تفصيلية للإجابات</span>
+                    </button>
+
+                    <button onclick="location.reload()" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-sm transition flex items-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                        </svg>
+                        <span>بدء امتحان جديد لطالبة أخرى</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== شهادة التقدير (تظهر للحاصلات على أكثر من 80%) ==================== -->
+        <div id="certificate-print-area" class="hidden">
+            <div class="certificate-border rounded-2xl p-6 sm:p-10 w-full max-w-4xl mx-auto text-center">
+                <!-- الزوايا الذهبية -->
+                <div class="flex items-center justify-between text-amber-600 mb-3">
+                    <span class="text-xs sm:text-sm font-extrabold tracking-wide uppercase bg-amber-50 border border-amber-300 px-3 py-1 rounded-full">
+                        ★ شهادة تفوق وتميز أكاديمي ★
+                    </span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-500" id="cert-date"></span>
+                </div>
+
+                <h2 class="text-3xl sm:text-5xl font-black text-navy-900 mb-2">شهادة تقدير</h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-transparent via-amber-500 to-transparent mx-auto mb-5"></div>
+
+                <p class="text-base sm:text-lg text-slate-700 font-semibold mb-2">
+                    تمنح إدارة وتقدير <strong class="text-navy-900">امتحان توفاس 5</strong> هذه الشهادة بكل فخر واعتزاز للطالبة المتفوقة:
+                </p>
+
+                <div class="my-4 py-3 px-6 bg-amber-50/70 border-y-2 border-amber-300/70 inline-block min-w-[280px] sm:min-w-[420px]">
+                    <p id="cert-student-name" class="text-2xl sm:text-4xl font-black text-navy-900"></p>
+                </div>
+
+                <p class="text-sm sm:text-lg text-slate-700 font-semibold max-w-2xl mx-auto leading-relaxed mb-6">
+                    المقيدة بالصف الأول — الفصل: <strong id="cert-student-class" class="text-navy-900"></strong> — تخصص: <strong id="cert-student-major" class="text-navy-900"></strong>،
+                    وذلك لحصولها على تقدير مشرف ونسبة مئوية <strong id="cert-percentage" class="text-emerald-700 text-xl font-black"></strong>
+                    (<span id="cert-score" class="font-bold"></span>) في أساسيات البرمجة.
+                </p>
+
+                <!-- التوقيعات والختم -->
+                <div class="grid grid-cols-2 gap-6 items-end pt-4 border-t border-amber-200/80 max-w-2xl mx-auto">
+                    <div class="text-center">
+                        <p class="text-xs text-slate-500 font-bold mb-1">إعداد وتقديم</p>
+                        <p class="text-base sm:text-lg font-black text-navy-900">مستر بكري خليفة</p>
+                        <p class="text-xs text-amber-700 font-semibold">معلم البرمجة والذكاء الاصطناعي</p>
+                    </div>
+                    <div class="text-center flex flex-col items-center">
+                        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full border-4 border-double border-amber-500/80 flex flex-col items-center justify-center text-amber-700 bg-amber-50/50 rotate-[-8deg]">
+                            <span class="text-[10px] font-extrabold">امتحان توفاس 5</span>
+                            <span class="text-xs font-black text-navy-900">ممتاز ★</span>
+                            <span class="text-[9px] font-bold">+80%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- قسم مراجعة الإجابات التفصيلية -->
+        <div id="review-section" class="hidden space-y-4 no-print">
+            <h3 class="text-xl font-black text-navy-900 px-1">مراجعة الأسئلة والإجابات النموذجية</h3>
+            <div id="review-list" class="space-y-4"></div>
+        </div>
+    </div>
+
+    <!-- ==================== 5. نافذة تعديل الأسئلة والاختيارات (وضع المعلم) ==================== -->
+    <div id="editor-modal" class="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5 overflow-y-auto hidden">
+        <div class="bg-white rounded-3xl max-w-4xl w-full shadow-2xl border border-slate-200 overflow-hidden my-auto flex flex-col max-h-[92vh]">
+            <!-- رأس نافذة التعديل -->
+            <div class="bg-gradient-to-l from-navy-900 to-sky-800 px-6 py-4 text-white flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="p-2 bg-amber-400/20 rounded-xl border border-amber-400/40 text-amber-300">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-black">لوحة تعديل الأسئلة والاختيارات (توفاس 5)</h3>
+                        <p class="text-xs text-sky-200">تُحفظ التعديلات تلقائياً في المتصفح وتظهر في الامتحان فوراً</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeEditorModal()" class="p-2 rounded-xl hover:bg-white/10 text-slate-200 hover:text-white transition cursor-pointer">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- جسم نافذة التعديل (قابل للتمرير) -->
+            <div id="editor-modal-body" class="p-5 sm:p-6 overflow-y-auto space-y-5 flex-grow">
+                <!-- رسالة حالة الحفظ / الاستعادة -->
+                <div id="editor-toast" class="rounded-xl p-3 text-sm font-bold flex items-center justify-between bg-emerald-50 border border-emerald-300 text-emerald-800">
+                    <span id="editor-toast-msg">✓ تم حفظ تعديلات السؤال رقم (8) وتحديث الامتحان بنجاح.</span>
+                </div>
+
+                <!-- اختيار رقم السؤال المراد تعديله -->
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <label for="editor-question-select" class="font-extrabold text-navy-900 text-sm sm:text-base">
+                        اختر السؤال المراد تعديله:
+                    </label>
+                    <select id="editor-question-select" onchange="loadQuestionIntoEditor(parseInt(this.value))" class="sm:w-2/3 px-4 py-2.5 rounded-xl border border-slate-300 bg-white font-bold text-slate-800 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none"><option value="0">السؤال 1: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="1">السؤال 2: حدد البرنامج الذي يقوم بإخراج: «أكملت 25 عاماً اليوم.»</option><option value="2">السؤال 3: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="3">السؤال 4: حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:</option><option value="4">السؤال 5: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="5">السؤال 6: حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:</option><option value="6">السؤال 7: حدد البرنامج الذي يقوم بإخراج: «ضمن نطاق التحميل.»</option><option value="7">السؤال 8: حدد البرنامج الذي يقوم بإخراج: «تشغيل المدفأة.»</option><option value="8">السؤال 9: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="9">السؤال 10: حدد البرنامج الذي يقوم بإخراج: «فوق السعة.»</option><option value="10">السؤال 11: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="11">السؤال 12: حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:</option><option value="12">السؤال 13: حدد البرنامج الذي يقوم بإخراج ما يلي:</option><option value="13">السؤال 14: حدد البرنامج الذي يقوم بإخراج: «تطبيق خصم الأطفال.»</option><option value="14">السؤال 15: حدد البرنامج الذي يقوم بإخراج: «سوف تحصل على مكافآت نقاط.»</option><option value="15">السؤال 16: حدد البرنامج الذي يقوم بإخراج: «تبقى القليل من الاستخدامات.»</option><option value="16">السؤال 17: حدد البرنامج الذي يقوم بإخراج: «لتخفيفه في الداخل.»</option><option value="17">السؤال 18: حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:</option><option value="18">السؤال 19: حدد البرنامج الذي يقوم بإخراج: «فوق الميزانية.»</option><option value="19">السؤال 20: حدد البرنامج الذي يقوم بإخراج: «ليس لديك ما يكفي من المال.»</option></select>
+                </div>
+
+                <!-- صيغة رأس السؤال -->
+                <div>
+                    <label for="editor-prompt" class="block text-sm font-extrabold text-slate-700 mb-1.5">
+                        صيغة رأس السؤال <span class="text-rose-500">*</span>
+                    </label>
+                    <input type="text" id="editor-prompt" placeholder="مثال: حدد البرنامج الذي يقوم بإخراج ما يلي:" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none font-bold text-slate-800">
+                </div>
+
+                <!-- محتوى صندوق السؤال (المخرجات أو الكود البرمجي) -->
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <label for="editor-output" class="text-sm font-extrabold text-slate-700">
+                            محتوى صندوق السؤال (المخرجات المطلوبة أو الكود البرمجي) - اختياري:
+                        </label>
+                        <label class="inline-flex items-center gap-2 cursor-pointer bg-white px-3 py-1.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700">
+                            <input type="checkbox" id="editor-is-code" onchange="toggleEditorOutputDirection()" class="w-4 h-4 accent-sky-600 rounded">
+                            <span>تنسيق ككود برمجي (من اليسار لليمين LTR)</span>
+                        </label>
+                    </div>
+                    <textarea id="editor-output" rows="4" placeholder="اتركه فارغاً إذا كان السؤال لا يحتوي على صندوق مخرجات أو كود..." class="output-box w-full p-3.5 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none text-sm font-semibold bg-white"></textarea>
+                </div>
+
+                <!-- الاختيارات وتحديد الإجابة الصحيحة -->
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-sm font-extrabold text-navy-900">الاختيارات (حدد الإجابة الصحيحة من الزر بجانب كل اختيار):</span>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="downloadUpdatedHtmlFile()" class="text-xs px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs font-extrabold flex items-center gap-1.5 transition cursor-pointer">
+                                <span>⬇️ تحميل نسخة HTML معدلة (تعمل في أي متصفح)</span>
+                            </button>
+                            <button type="button" onclick="exportQuestionsJson()" class="text-xs px-3 py-1.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-300 font-bold flex items-center gap-1.5 transition cursor-pointer">
+                                <span>تصدير JSON</span>
+                            </button>
+                            <label class="text-xs px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-300 font-bold flex items-center gap-1.5 transition cursor-pointer">
+                                <span>استيراد JSON</span>
+                                <input type="file" id="import-json-input" accept=".json,application/json" onchange="importQuestionsJson(event)" class="hidden">
+                            </label>
+                            <button type="button" onclick="copyPermanentCodeSnippet()" class="text-xs px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 font-bold flex items-center gap-1.5 transition cursor-pointer">
+                                <span>نسخ كود التثبيت</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- الاختيار 1 -->
+                        <div class="border-2 border-slate-200 rounded-2xl p-3.5 bg-white space-y-2" id="opt-box-0">
+                            <div class="flex items-center justify-between">
+                                <span class="font-extrabold text-sm text-navy-900">الاختيار رقم (1)</span>
+                                <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                                    <input type="radio" name="editor-correct" value="0" class="accent-emerald-600">
+                                    <span>الإجابة الصحيحة</span>
+                                </label>
+                            </div>
+                            <textarea id="editor-opt-0" rows="4" class="code-block w-full p-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-sky-600 outline-none"></textarea>
+                        </div>
+
+                        <!-- الاختيار 2 -->
+                        <div class="border-2 border-slate-200 rounded-2xl p-3.5 bg-white space-y-2" id="opt-box-1">
+                            <div class="flex items-center justify-between">
+                                <span class="font-extrabold text-sm text-navy-900">الاختيار رقم (2)</span>
+                                <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                                    <input type="radio" name="editor-correct" value="1" class="accent-emerald-600">
+                                    <span>الإجابة الصحيحة</span>
+                                </label>
+                            </div>
+                            <textarea id="editor-opt-1" rows="4" class="code-block w-full p-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-sky-600 outline-none"></textarea>
+                        </div>
+
+                        <!-- الاختيار 3 -->
+                        <div class="border-2 border-slate-200 rounded-2xl p-3.5 bg-white space-y-2" id="opt-box-2">
+                            <div class="flex items-center justify-between">
+                                <span class="font-extrabold text-sm text-navy-900">الاختيار رقم (3)</span>
+                                <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                                    <input type="radio" name="editor-correct" value="2" class="accent-emerald-600">
+                                    <span>الإجابة الصحيحة</span>
+                                </label>
+                            </div>
+                            <textarea id="editor-opt-2" rows="4" class="code-block w-full p-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-sky-600 outline-none"></textarea>
+                        </div>
+
+                        <!-- الاختيار 4 -->
+                        <div class="border-2 border-slate-200 rounded-2xl p-3.5 bg-white space-y-2" id="opt-box-3">
+                            <div class="flex items-center justify-between">
+                                <span class="font-extrabold text-sm text-navy-900">الاختيار رقم (4)</span>
+                                <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                                    <input type="radio" name="editor-correct" value="3" class="accent-emerald-600">
+                                    <span>الإجابة الصحيحة</span>
+                                </label>
+                            </div>
+                            <textarea id="editor-opt-3" rows="4" class="code-block w-full p-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-sky-600 outline-none"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مربع تأكيد استعادة الأسئلة الأصلية (مخفي افتراضياً) -->
+                <div id="reset-confirm-box" class="hidden bg-rose-50 border-2 border-rose-300 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <span class="text-xs sm:text-sm font-extrabold text-rose-800">
+                        ⚠️ هل أنت متأكد من حذف جميع التعديلات واستعادة الأسئلة الأصلية للنموذج؟
+                    </span>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" onclick="confirmResetQuestions()" class="px-4 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold cursor-pointer">
+                            نعم، استعادة الأصل
+                        </button>
+                        <button type="button" onclick="toggleResetConfirm(false)" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 text-slate-700 text-xs font-bold cursor-pointer">
+                            تراجع
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- أزرار التحكم السفلية لنافذة التعديل -->
+            <div class="bg-slate-100 border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3 shrink-0">
+                <button type="button" onclick="toggleResetConfirm(true)" class="px-4 py-2.5 rounded-xl border border-rose-300 bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-xs sm:text-sm transition flex items-center gap-1.5 cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>استعادة الأسئلة الأصلية</span>
+                </button>
+
+                <div class="flex items-center gap-3">
+                    <button type="button" onclick="closeEditorModal()" class="px-5 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-sm transition cursor-pointer">
+                        إغلاق
+                    </button>
+                    <button type="button" onclick="saveQuestionEdits()" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span>حفظ التعديلات</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- تذييل الصفحة -->
+    <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs sm:text-sm text-slate-500 font-semibold mt-auto no-print">
+        جميع الحقوق محفوظة © امتحان توفاس 5 - إعداد <strong class="text-navy-900">مستر بكري خليفة</strong> | الصف الأول (برمجة وذكاء اصطناعي)
+    </footer>
+
+    <!-- ==================== المنطق البرمجي للتطبيق (JavaScript) ==================== -->
+    <script>
+        // مفتاح التخزين المحلي للأسئلة المعدلة الخاص بامتحان توفاس 5
+        const STORAGE_KEY = 'tofas_exam_5_custom_1797357228152';
+
+        // النسخة الأصلية الافتراضية لأسئلة امتحان توفاس 5 (20 سؤالاً مطابقة للصور)
+        const defaultExamQuestions = [
+          {
+                    "id": 1,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "120\nتم تطبيق الخصم\n90",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let breadPrice = \"120\";\nconsole.log(breadPrice);\nbreadPrice = \"90\";\nconsole.log(breadPrice);",
+                              "let breadPrice = \"120\";\nbreadPrice = \"90\";\nconsole.log(breadPrice);\nconsole.log(\"تم تطبيق الخصم\");",
+                              "let breadPrice = \"120\";\nconsole.log(breadPrice);\nconsole.log(\"تم تطبيق الخصم\");\nbreadPrice = \"90\";\nconsole.log(breadPrice);",
+                              "let breadPrice = \"90\";\nconsole.log(breadPrice);\nconsole.log(\"تم تطبيق الخصم\");\nlet breadPrice = \"120\";"
+                    ],
+                    "correctIndex": 2
+          },
+          {
+                    "id": 2,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «أكملت 25 عاماً اليوم.»",
+                    "output": "أكملت 25 عاماً اليوم.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let today = \"27 سبتمبر\";\nlet myBirthday = \"27 سبتمبر\";\nif (today > myBirthday) {\n  console.log(\"أكملت 25 عاماً اليوم.\");\n}",
+                              "let today = \"27 سبتمبر\";\nlet myBirthday = \"27 سبتمبر\";\nif (today == myBirthday) {\n  console.log(\"أكملت 25 عاماً اليوم.\");\n}",
+                              "let today = \"27 سبتمبر\";\nlet myBirthday = \"27 سبتمبر\";\nif (today > myBirthday) {\n  console.log(\"أكملت 25 عاماً اليوم.\");\n}",
+                              "if (today == myBirthday) {\n  console.log(\"أكملت 25 عاماً اليوم.\");\n}\nlet today = \"27 سبتمبر\";\nlet myBirthday = \"27 سبتمبر\";"
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 3,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "اسمي كومي.\nشكراً لاستضافتي اليوم.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "console.log(\"اسمي كومي.\");\nconsole.log(\"شكراً لاستضافتي اليوم.\");",
+                              "\"اسمي كومي.\";\n\"شكراً لاستضافتي اليوم.\";",
+                              "console.log(\"اسمي كومي.\");\n\"شكراً لاستضافتي اليوم.\";"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 4,
+                    "prompt": "حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:",
+                    "output": "console.log(\"دعنا نحسب.\");\nconsole.log(8 + 2);",
+                    "isCodePrompt": true,
+                    "options": [
+                              "دعنا نحسب.\n6",
+                              "دعنا نحسب.\n16",
+                              "دعنا نحسب.\n10",
+                              "دعنا نحسب.\n4"
+                    ],
+                    "correctIndex": 2
+          },
+          {
+                    "id": 5,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "صيف",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let season \"صيف\";\nconsole.log(season);",
+                              "let season = \"صيف\";\nconsole.log(season);",
+                              "\"صيف\" = let season;\nconsole.log(season);"
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 6,
+                    "prompt": "حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:",
+                    "output": "let nextStation = \"المحطة A\";\n\nconsole.log(\"المحطة التالية:\");\nconsole.log(nextStation);\nnextStation = \"المحطة B\";\nconsole.log(\"المحطة التالية:\");\nconsole.log(nextStation);",
+                    "isCodePrompt": true,
+                    "options": [
+                              "المحطة التالية:\nالمحطة A\nالمحطة التالية:\nالمحطة A",
+                              "المحطة التالية:\nالمحطة A\nالمحطة التالية:\nالمحطة B",
+                              "المحطة التالية:\nالمحطة B\nالمحطة التالية:\nالمحطة A"
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 7,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «ضمن نطاق التحميل.»",
+                    "output": "ضمن نطاق التحميل.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let weight = 50;\nlet weightLimit = 100;\nif (weight >= weightLimit) {\n console.log(\"تم تجاوز حد الوزن.\");\n} if {\n console.log(\"ضمن نطاق التحميل.\");\n}",
+                              "let weight = 50;\nlet weightLimit = 100;\nif (weight >= weightLimit) {\n console.log(\"تم تجاوز حد الوزن.\");\n} else if {\n console.log(\"ضمن نطاق التحميل.\");\n}",
+                              "let weight = 50;\nlet weightLimit = 100;\nif (weight >= weightLimit) {\n console.log(\"تم تجاوز حد الوزن.\");\n} else {\n console.log(\"ضمن نطاق التحميل.\");\n}",
+                              "let weight  50;\nlet weightLimit  100;\nif (weight > weightLimit) {\n console.log(\"تم تجاوز حد الوزن.\");\n} else {\n console.log(\"ضمن نطاق التحميل.\");\n}"
+                    ],
+                    "correctIndex": 2
+          },
+          {
+                    "id": 8,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «تشغيل المدفأة.»",
+                    "output": "تشغيل المدفأة.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let currentRoomTemperature = 14;\nlet heatingActivationTemperature = 16;\nlet coolingActivationTemperature = 30;\nif (currentRoomTemperature > coolingActivationTemperature) {\n console.log(\"تشغيل مكيف الهواء\");\n} else if (currentRoomTemperature > heatingActivationTemperature) {\n console.log(\"تشغيل المدفأة\");\n} else {\n console.log(\"درجة الحرارة معتدلة\");\n}",
+                              "let currentRoomTemperature = 14;\nlet heatingActivationTemperature = 16;\nlet coolingActivationTemperature = 30;\nif (currentRoomTemperature > coolingActivationTemperature) {\n console.log(\"تشغيل مكيف الهواء\");\n} else if (currentRoomTemperature < heatingActivationTemperature) {\n console.log(\"تشغيل المدفأة\");\n} else {\n console.log(\"درجة الحرارة معتدلة\");\n}",
+                              "let currentRoomTemperature 14;\nlet heatingActivationTemperature 16;\nlet coolingActivationTemperature  30;\nif (currentRoomTemperature < coolingActivationTemperature) {\n console.log(\"تشغيل مكيف الهواء\");\n} else  (currentRoomTemperature < heatingActivationTemperature) {\n console.log(\"تشغيل المدفأة\");\n} else {\n console.log(\"درجة الحرارة معتدلة\");\n}",
+                              "let currentRoomTemperature = 14;\nlet heatingActivationTemperature = 16;\nlet coolingActivationTemperature = 30;\nif (currentRoomTemperature > coolingActivationTemperature) {\n console.log(\"تشغيل مكيف الهواء\");\n} else if (currentRoomTemperature < heatingActivationTemperature) {\n console.log(\"تشغيل المدفأة\");\n} else {\n console.log(\"درجة الحرارة معتدلة\");\n}"
+                    ],
+                    "correctIndex": 3
+          },
+          {
+                    "id": 9,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "عالي\nتوقف",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let fanStatus = \"عالي\";\nconsole.log(fanStatus);\nfanStatus = \"توقف\";\nconsole.log(fanStatus);",
+                              "let fanStatus = \"عالي\";\nfanStatus = \"توقف\";\nconsole.log(fanStatus);\nconsole.log(fanStatus);",
+                              "let fanStatus = \"عالي\";\nconsole.log(fanStatus);\nconsole.log(fanStatus);\nfanStatus = \"توقف\";"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 10,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «فوق السعة.»",
+                    "output": "فوق السعة.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "if (peopleNum > venueCapacity) {\n console.log(\"فوق السعة.\");\n} else if (peopleNum < venueCapacity) {\n console.log(\"يمكن للجميع الدخول.\");\n} else {\n console.log(\"بكامل الطاقة.\");\n}\nlet peopleNum = 1200;\nlet venueCapacity = 1000;",
+                              "let peopleNum = 1200;\nlet venueCapacity = 1000;\nif (peopleNum > venueCapacity) {\n console.log(\"فوق السعة.\");\n} else if (peopleNum < venueCapacity) {\n console.log(\"يمكن للجميع الدخول.\");\n} else {\n console.log(\"بكامل الطاقة.\");\n}",
+                              "let peopleNum = 1200;\nlet venueCapacity = 1000;\nif (peopleNum > venueCapacity) {\n console.log(\"فوق السعة.\");\n} else (peopleNum < venueCapacity) {\n console.log(\"يمكن للجميع الدخول.\");\n} else {\n console.log(\"بكامل الطاقة.\");\n}",
+                              "\nif (peopleNum > venueCapacity) {\n console.log(\"فوق السعة.\");\n} else if (peopleNum < venueCapacity) {\n console.log(\"يمكن للجميع الدخول.\");\n} else {\n console.log(\"بكامل الطاقة.\");\n}"
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 11,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "الجو مشمس اليوم.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "console.log(\"الجو مشمس اليوم.\");",
+                              "\"الجو مشمس اليوم\";",
+                              "console.log = \"الجو مشمس اليوم.\";"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 12,
+                    "prompt": "حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:",
+                    "output": "let num1 = 7;\nlet num2 = 2;\n\nconsole.log(num1 * num2);\nconsole.log(num1 - num2);",
+                    "isCodePrompt": true,
+                    "options": [
+                              "9\n5",
+                              "14\n5",
+                              "14\n9",
+                              "5\n14"
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 13,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج ما يلي:",
+                    "output": "8",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let num = 9;\nnum = num - 1;\nconsole.log(num);",
+                              "let num = 9;\nnum - 1 = num;\nconsole.log(num);",
+                              "let num = 9;\nnum = num + 1;\nconsole.log(num);"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 14,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «تطبيق خصم الأطفال.»",
+                    "output": "تطبيق خصم الأطفال.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let currentAge = 4;\nlet childAge = 6;\nif (currentAge <= childAge) {\n console.log(\"تطبيق خصم الأطفال.\");\n} else {\n console.log(\"الأجرة العادية.\");\n}",
+                              "let currentAge = 4;\nlet childAge = 6;\nif (currentAge > childAge) {\n console.log(\"تطبيق خصم الأطفال.\");\n} else {\n console.log(\"الأجرة العادية.\");\n}",
+                              "let currentAge = 4;\nlet childAge = 6;\nelse if (currentAge <= childAge) {\n console.log(\"تطبيق خصم الأطفال.\");\n} else {\n console.log(\"الأجرة العادية.\");\n}"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 15,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «سوف تحصل على مكافآت نقاط.»",
+                    "output": "سوف تحصل على مكافآت نقاط.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let paymentMethod = \"النقدي\";\nlet paymentMethodWithCampaign = \"بطاقة الائتمان\";\nlet paymentMethodWithRewardPoint = \"النقاط\";\nif (paymentMethod == paymentMethodWithCampaign) {\n console.log(\"يمكنك المشاركة في العرض الترويجي.\");\n} else if (paymentMethod == paymentMethodWithRewardPoint) {\n console.log(\"سوف تحصل على مكافآت نقاط.\");\n} else {\n console.log(\"لا توجد مزايا خاصة.\");\n}",
+                              "let paymentMethod = \"بطاقة الائتمان\";\nlet paymentMethodWithCampaign = \"بطاقة الائتمان\";\nlet paymentMethodWithRewardPoint = \"النقاط\";\nif (paymentMethod == paymentMethodWithCampaign) {\n console.log(\"يمكنك المشاركة في العرض الترويجي.\");\n} else if (paymentMethod == paymentMethodWithRewardPoint) {\n console.log(\"سوف تحصل على مكافآت نقاط.\");\n} else {\n console.log(\"لا توجد مزايا خاصة.\");\n}",
+                              "let paymentMethod = \"النقاط\";\nlet paymentMethodWithCampaign = \"بطاقة الائتمان\";\nlet paymentMethodWithRewardPoint = \"النقاط\";\nif (paymentMethod == paymentMethodWithCampaign) {\n console.log(\"يمكنك المشاركة في العرض الترويجي.\");\n} else if (paymentMethod == paymentMethodWithRewardPoint) {\n console.log(\"سوف تحصل على مكافآت نقاط.\");\n} else {\n console.log(\"لا توجد مزايا خاصة.\");\n}"
+                    ],
+                    "correctIndex": 2
+          },
+          {
+                    "id": 16,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «تبقى القليل من الاستخدامات.»",
+                    "output": "تبقى القليل من الاستخدامات.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let useCount = 10;\nlet limitUseCount = 12;\nif (useCount == limitUseCount) {\n console.log(\"تم الوصول إلى حد الاستخدام.\");\n} else (useCount >= 8) {\n console.log(\"تبقى القليل من الاستخدامات.\");\n}",
+                              "let useCount >10;\nlet limitUseCount > 12;\nif (useCount == limitUseCount) {\n console.log(\"تم الوصول إلى حد الاستخدام.\");\n} else if (useCount > 8) {\n console.log(\"تبقى القليل من الاستخدامات.\");\n}",
+                              "let useCount > 10;\nlet limitUseCount > 12;\nif (useCount > limitUseCount) {\n console.log(\"تم الوصول إلى حد الاستخدام.\");\n} else if (useCount >= 8) {\n console.log(\"تبقى القليل من الاستخدامات.\");\n}",
+                              "let useCount =10;\nlet limitUseCount = 12;\nif (useCount == limitUseCount) {\n console.log(\"تم الوصول إلى حد الاستخدام.\");\n} else if (useCount >= 8) {\n console.log(\"تبقى القليل من الاستخدامات.\");\n}"
+                    ],
+                    "correctIndex": 3
+          },
+          {
+                    "id": 17,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «لتخفيفه في الداخل.»",
+                    "output": "لتخفيفه في الداخل.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let weather = \"مطر\";\nif (weather(\"مطر\")) {\n console.log(\"لتخفيفه في الداخل.\");\n} else {\n console.log(\"لتخفيفه تحت الشمس.\");\n}",
+                              "let weather = \"مطر\";\nif (weather === \"مطر\") {\n console.log(\"لتخفيفه في الداخل.\");\n} else {\n console.log(\"لتخفيفه تحت الشمس.\");\n}",
+                              "let weather = \"مطر\";\nif (weather  \"مطر\") {\n console.log(\"لتخفيفه في الداخل.\");\n} else {\n console.log(\"لتخفيفه تحت الشمس.\");\n}",
+                              "let weather = \"مطر\";\nif (weather == \"مطر\") {\n console.log(\"لتخفيفه في الداخل.\");\n} else {\n console.log(\"لتخفيفه تحت الشمس.\");\n}"
+                    ],
+                    "correctIndex": 3
+          },
+          {
+                    "id": 18,
+                    "prompt": "حدد النتيجة التي سيتم إخراجها عند تنفيذ هذا البرنامج:",
+                    "output": "let purchaseAmount = 2200;\nlet freeShippingAmount = 2000;\n\nif (purchaseAmount > freeShippingAmount) {\n console.log(\"سيكون الشحن مجاناً.\");\n} else {\n console.log(\"سيتم تطبيق رسوم الشحن.\");\n}",
+                    "isCodePrompt": true,
+                    "options": [
+                              "سيتم تطبيق رسوم الشحن.",
+                              "سيكون الشحن مجاناً."
+                    ],
+                    "correctIndex": 1
+          },
+          {
+                    "id": 19,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «فوق الميزانية.»",
+                    "output": "فوق الميزانية.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "let purchasePrice = 4000;\nlet additionalPurchasePrice = 2000;\nlet budget = 5000;\npurchasePrice = purchasePrice + additionalPurchasePrice;\nif (purchasePrice > budget) {\n console.log(\"فوق الميزانية.\");\n} else {\n console.log(\"ضمن الميزانية.\");\n}",
+                              "let purchasePrice = 4000;\nlet additionalPurchasePrice = 2000;\nlet budget = 5000;\nif (purchasePrice > budget) {\n console.log(\"فوق الميزانية.\");\n} else {\n console.log(\"ضمن الميزانية.\");\n}\npurchasePrice = purchasePrice + additionalPurchasePrice;",
+                              "let purchasePrice = 4000;\nlet additionalPurchasePrice = 2000;\nlet budget = 5000;\npurchasePrice = purchasePrice + additionalPurchasePrice;\nif (purchasePrice > budget) {\n console.log(\"فوق الميزانية.\");\n} else {\n console.log(\"ضمن الميزانية.\");\n}"
+                    ],
+                    "correctIndex": 0
+          },
+          {
+                    "id": 20,
+                    "prompt": "حدد البرنامج الذي يقوم بإخراج: «ليس لديك ما يكفي من المال.»",
+                    "output": "ليس لديك ما يكفي من المال.",
+                    "isCodePrompt": false,
+                    "options": [
+                              "\nif (myWallet > bookPrice) {\n console.log(\"يمكنك شراء الكتاب.\");\n} else {\n console.log(\"ليس لديك ما يكفي من المال.\");\nlet bookPrice = 1500;\nlet myWallet = 1000;}\n",
+                              "let bookPrice = 1500;\nlet myWallet = 1000;\nif (myWallet = bookPrice) {\n console.log(\"يمكنك شراء الكتاب.\");\n} else {\n console.log(\"ليس لديك ما يكفي من المال.\");\n}",
+                              "if (myWallet < bookPrice) {\n console.log(\"يمكنك شراء الكتاب.\");\n} else {\n console.log(\"ليس لديك ما يكفي من المال.\");\n}\nlet bookPrice = 1500;\nlet myWallet = 1000;",
+                              "let bookPrice = 1500;\nlet myWallet = 1000;\nif (myWallet < bookPrice) {\n console.log(\"يمكنك شراء الكتاب.\");\n} else {\n console.log(\"ليس لديك ما يكفي من المال.\");\n}"
+                    ],
+                    "correctIndex": 3
+          }
+];
+
+        // تحميل الأسئلة من التخزين المحلي أو استخدام النسخة الافتراضية
+        function loadQuestions() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        return parsed;
+                    }
+                }
+            } catch (err) {
+                console.warn("تعذر قراءة الأسئلة المحفوظة، سيتم استخدام النسخة الافتراضية:", err);
+            }
+            return JSON.parse(JSON.stringify(defaultExamQuestions));
+        }
+
+        // حالة التطبيق العامة
+        let questions = loadQuestions();
+        let currentQuestionIndex = 0;
+        let userAnswers = new Array(questions.length).fill(null);
+        let studentInfo = { name: "", className: "", major: "" };
+        let totalSeconds = 40 * 60; // 40 دقيقة = 2400 ثانية
+        let timerInterval = null;
+        let isExamSubmitted = false;
+
+        // الهروب الآمن للنصوص عند عرض الأكواد داخل HTML
+        function escapeHtml(text) {
+            return String(text || '')
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        // تحديث إجمالي عدد الأسئلة في واجهة البداية والامتحان
+        function syncQuestionTotals() {
+            const total = questions.length;
+            const startTotal = document.getElementById('start-total-q');
+            if (startTotal) startTotal.textContent = `${total} سؤالاً`;
+            const totalQNum = document.getElementById('total-q-num');
+            if (totalQNum) totalQNum.textContent = total;
+            const navTotalQ = document.getElementById('nav-total-q');
+            if (navTotalQ) navTotalQ.textContent = total;
+        }
+        syncQuestionTotals();
+
+        // التحقق من بيانات الطالبة وبدء الامتحان
+        function startExam(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('student-name');
+            const classInput = document.getElementById('student-class');
+            const majorInput = document.getElementById('student-major');
+            const alertBox = document.getElementById('validation-alert');
+            const alertText = document.getElementById('validation-text');
+
+            const name = nameInput.value.trim();
+            const className = classInput.value.trim();
+            const major = majorInput.value.trim();
+
+            if (!name || !className || !major) {
+                alertText.textContent = "يرجى إدخال (اسم الطالبة، الفصل الدراسي، والتخصص) بالكامل قبل بدء الامتحان.";
+                alertBox.classList.remove('hidden');
+                return;
+            }
+
+            alertBox.classList.add('hidden');
+            studentInfo = { name, className, major };
+
+            document.getElementById('header-name').textContent = name;
+            document.getElementById('header-class').textContent = className;
+            document.getElementById('header-major').textContent = major;
+
+            document.getElementById('start-screen').classList.add('hidden');
+            const examScreen = document.getElementById('exam-screen');
+            examScreen.classList.remove('hidden');
+            examScreen.classList.add('flex');
+
+            currentQuestionIndex = 0;
+            userAnswers = new Array(questions.length).fill(null);
+            totalSeconds = 40 * 60;
+            isExamSubmitted = false;
+
+            syncQuestionTotals();
+            renderQuestion();
+            renderNavigator();
+            startTimer();
+        }
+
+        // يتم تشغيل startExam مباشرة من حدث submit الموجود على النموذج.
+
+        // تشغيل المؤقت التنازلي (40 دقيقة)
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            updateTimerDisplay();
+
+            timerInterval = setInterval(() => {
+                totalSeconds--;
+                updateTimerDisplay();
+
+                if (totalSeconds <= 0) {
+                    clearInterval(timerInterval);
+                    if (!isExamSubmitted) {
+                        finalizeExam(true);
+                    }
+                }
+            }, 1000);
+        }
+
+        // تحديث شكل المؤقت ولونه
+        function updateTimerDisplay() {
+            const safeSeconds = Math.max(0, totalSeconds);
+            const mins = Math.floor(safeSeconds / 60);
+            const secs = safeSeconds % 60;
+            const formatted = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+
+            const display = document.getElementById('timer-display');
+            const container = document.getElementById('timer-container');
+            const icon = document.getElementById('timer-icon');
+
+            display.textContent = formatted;
+
+            // تحذير بصري في آخر 5 دقائق (300 ثانية)
+            if (safeSeconds <= 300) {
+                container.className = "flex items-center gap-2.5 bg-rose-950 border-2 border-rose-400 px-4 py-2 rounded-2xl shadow-lg timer-urgent";
+                icon.className = "w-6 h-6 text-rose-300";
+                display.className = "font-mono font-bold text-xl sm:text-2xl tracking-wider text-rose-200";
+            }
+        }
+
+        // عرض السؤال الحالي والاختيارات
+        function renderQuestion() {
+            const q = questions[currentQuestionIndex];
+            const selectedOption = userAnswers[currentQuestionIndex];
+
+            document.getElementById('current-q-num').textContent = currentQuestionIndex + 1;
+            document.getElementById('total-q-num').textContent = questions.length;
+            document.getElementById('question-prompt').textContent = q.prompt;
+
+            const badge = document.getElementById('q-status-badge');
+            if (selectedOption !== null) {
+                badge.textContent = `تم اختيار الخيار (${selectedOption + 1})`;
+                badge.className = "text-xs px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-200 border border-emerald-400/40 font-bold";
+            } else {
+                badge.textContent = "غير مجاب";
+                badge.className = "text-xs px-3 py-1 rounded-full bg-slate-700 text-slate-300 font-semibold";
+            }
+
+            // صندوق المخرجات المطلوبة أو الكود البرمجي
+            const outputWrapper = document.getElementById('expected-output-wrapper');
+            const outputText = document.getElementById('expected-output-text');
+            const boxDot = document.getElementById('box-indicator-dot');
+            const boxLabel = document.getElementById('box-header-label');
+
+            if (q.output && q.output.trim() !== "") {
+                outputWrapper.classList.remove('hidden');
+                if (q.isCodePrompt) {
+                    outputText.className = "code-block bg-white p-4 rounded-xl border border-slate-200 text-slate-900 font-medium text-sm sm:text-base shadow-xs";
+                    boxDot.className = "w-2.5 h-2.5 rounded-full bg-sky-500 inline-block";
+                    boxLabel.textContent = "الكود البرمجي المطلوب تتبع تنفيذه (Code)";
+                } else {
+                    outputText.className = "output-box bg-white p-4 rounded-xl border border-slate-200 text-slate-900 font-bold text-base sm:text-lg shadow-xs";
+                    boxDot.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block";
+                    boxLabel.textContent = "شاشة المخرجات المطلوبة (Output)";
+                }
+                outputText.textContent = q.output;
+            } else {
+                outputWrapper.classList.add('hidden');
+            }
+
+            // توليد بطاقات الاختيارات
+            const grid = document.getElementById('options-grid');
+            grid.innerHTML = "";
+
+            q.options.forEach((optText, idx) => {
+                const isSelected = selectedOption === idx;
+                const card = document.createElement('button');
+                card.type = "button";
+                card.onclick = () => selectOption(idx);
+
+                card.className = isSelected
+                    ? "text-right rounded-2xl p-4 border-2 border-emerald-500 bg-emerald-50/70 shadow-md transition flex flex-col gap-3 cursor-pointer ring-2 ring-emerald-200"
+                    : "text-right rounded-2xl p-4 border-2 border-slate-200 bg-white hover:border-sky-400 hover:bg-sky-50/30 shadow-xs transition flex flex-col gap-3 cursor-pointer";
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between w-full">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full font-extrabold text-sm ${isSelected ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700 border border-slate-300'}">
+                            ${idx + 1}
+                        </span>
+                        <span class="text-xs font-bold ${isSelected ? 'text-emerald-700' : 'text-slate-400'}">
+                            ${isSelected ? '✓ تم الاختيار' : 'اضغط للاختيار'}
+                        </span>
+                    </div>
+                    <div class="code-block w-full bg-slate-50/90 p-3.5 rounded-xl border border-slate-200/80 text-slate-800 text-xs sm:text-sm flex-grow">${escapeHtml(optText)}</div>
+                `;
+
+                grid.appendChild(card);
+            });
+
+            // تحديث حالة أزرار السابق والتالي
+            document.getElementById('prev-btn').disabled = currentQuestionIndex === 0;
+            document.getElementById('next-btn').disabled = currentQuestionIndex === questions.length - 1;
+        }
+
+        // اختيار إجابة وتحديث العدادات ولوحة المفاتيح
+        function selectOption(optionIndex) {
+            if (isExamSubmitted) return;
+            userAnswers[currentQuestionIndex] = optionIndex;
+            renderQuestion();
+            renderNavigator();
+        }
+
+        // الانتقال إلى السؤال السابق
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderQuestion();
+                renderNavigator();
+            }
+        }
+
+        // الانتقال إلى السؤال التالي
+        function nextQuestion() {
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+                renderNavigator();
+            }
+        }
+
+        // الانتقال المباشر إلى سؤال من لوحة المفاتيح الجانبية
+        function goToQuestion(index) {
+            if (index >= 0 && index < questions.length) {
+                currentQuestionIndex = index;
+                renderQuestion();
+                renderNavigator();
+            }
+        }
+
+        // تحديث لوحة المفاتيح الجانبية وعداد الأسئلة المجابة
+        function renderNavigator() {
+            const navGrid = document.getElementById('navigator-grid');
+            navGrid.innerHTML = "";
+
+            let answeredCount = 0;
+
+            questions.forEach((_, idx) => {
+                const isAnswered = userAnswers[idx] !== null;
+                if (isAnswered) answeredCount++;
+
+                const isCurrent = idx === currentQuestionIndex;
+                const btn = document.createElement('button');
+                btn.type = "button";
+                btn.onclick = () => goToQuestion(idx);
+                btn.textContent = idx + 1;
+
+                let classes = "h-10 rounded-xl font-extrabold text-sm transition flex items-center justify-center cursor-pointer ";
+                if (isCurrent) {
+                    classes += "bg-sky-600 text-white ring-2 ring-sky-300 shadow-md scale-105";
+                } else if (isAnswered) {
+                    classes += "bg-emerald-500 hover:bg-emerald-600 text-white shadow-xs";
+                } else {
+                    classes += "bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300";
+                }
+
+                btn.className = classes;
+                navGrid.appendChild(btn);
+            });
+
+            document.getElementById('answered-count').textContent = answeredCount;
+            document.getElementById('remaining-count').textContent = questions.length - answeredCount;
+        }
+
+        // فتح نافذة تأكيد التسليم
+        function openSubmitModal() {
+            const answered = userAnswers.filter(ans => ans !== null).length;
+            const unanswered = questions.length - answered;
+
+            document.getElementById('modal-answered').textContent = `${answered} من ${questions.length}`;
+            document.getElementById('modal-unanswered').textContent = unanswered;
+            document.getElementById('submit-modal').classList.remove('hidden');
+        }
+
+        // إغلاق نافذة تأكيد التسليم
+        function closeSubmitModal() {
+            document.getElementById('submit-modal').classList.add('hidden');
+        }
+
+        // إنهاء الامتحان وحساب النتيجة وإظهار الشهادة إذا كانت النسبة > 80%
+        function finalizeExam(isAutoSubmitted) {
+            isExamSubmitted = true;
+            if (timerInterval) clearInterval(timerInterval);
+            closeSubmitModal();
+
+            let correctCount = 0;
+            questions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.correctIndex) {
+                    correctCount++;
+                }
+            });
+
+            const totalQuestions = questions.length;
+            const percentage = Math.round((correctCount / totalQuestions) * 100);
+
+            document.getElementById('exam-screen').classList.add('hidden');
+            document.getElementById('exam-screen').classList.remove('flex');
+            const resultScreen = document.getElementById('result-screen');
+            resultScreen.classList.remove('hidden');
+
+            if (isAutoSubmitted) {
+                document.getElementById('auto-submit-badge').classList.remove('hidden');
+            }
+
+            document.getElementById('res-name').textContent = studentInfo.name;
+            document.getElementById('res-class').textContent = studentInfo.className;
+            document.getElementById('res-major').textContent = studentInfo.major;
+            document.getElementById('res-score').textContent = `${correctCount} / ${totalQuestions}`;
+            document.getElementById('res-percentage').textContent = `${percentage}%`;
+
+            const msgBox = document.getElementById('result-message-box');
+            const msgContent = document.getElementById('result-message-content');
+            const certArea = document.getElementById('certificate-print-area');
+            const printBtn = document.getElementById('print-cert-btn');
+
+            // شهادة تقدير للحاصلات على أكثر من 80%
+            if (percentage > 80) {
+                msgBox.className = "rounded-2xl p-5 mb-6 border-2 border-amber-300 bg-amber-50 flex flex-col sm:flex-row items-center justify-between gap-4";
+                msgContent.innerHTML = `
+                    <h4 class="text-lg sm:text-xl font-black text-amber-900 mb-1">🎉 مبارك التفوق والتميز!</h4>
+                    <p class="text-sm text-amber-800 font-semibold">
+                        لقد اجتزتِ الامتحان بنسبة تتجاوز 80%، وتم إصدار <strong>شهادة التقدير</strong> الخاصة بكِ بالأسفل ويمكنكِ طباعتها الآن.
+                    </p>
+                `;
+                printBtn.classList.remove('hidden');
+                certArea.classList.remove('hidden');
+
+                document.getElementById('cert-student-name').textContent = studentInfo.name;
+                document.getElementById('cert-student-class').textContent = studentInfo.className;
+                document.getElementById('cert-student-major').textContent = studentInfo.major;
+                document.getElementById('cert-percentage').textContent = `${percentage}%`;
+                document.getElementById('cert-score').textContent = `${correctCount} من ${totalQuestions}`;
+                document.getElementById('cert-date').textContent = new Date().toLocaleDateString('ar-EG', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric'
+                });
+            } else {
+                msgBox.className = "rounded-2xl p-5 mb-6 border border-sky-200 bg-sky-50 flex flex-col sm:flex-row items-center justify-between gap-4";
+                msgContent.innerHTML = `
+                    <h4 class="text-lg sm:text-xl font-black text-navy-900 mb-1">تم تسليم الامتحان بنجاح</h4>
+                    <p class="text-sm text-slate-700 font-semibold">
+                        نشكركِ على أدائكِ. للحصول على شهادة التقدير الفورية يلزم الحصول على نسبة أعلى من <strong>80%</strong>. يمكنكِ مراجعة إجاباتكِ بالأسفل.
+                    </p>
+                `;
+                printBtn.classList.add('hidden');
+                certArea.classList.add('hidden');
+            }
+
+            renderReviewList();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // إظهار أو إخفاء قائمة المراجعة التفصيلية
+        function toggleReviewSection() {
+            const section = document.getElementById('review-section');
+            const label = document.getElementById('review-toggle-text');
+            const isHidden = section.classList.contains('hidden');
+
+            if (isHidden) {
+                section.classList.remove('hidden');
+                label.textContent = "إخفاء مراجعة الإجابات";
+            } else {
+                section.classList.add('hidden');
+                label.textContent = "عرض مراجعة تفصيلية للإجابات";
+            }
+        }
+
+        // بناء بطاقات المراجعة التفصيلية بعد انتهاء الامتحان
+        function renderReviewList() {
+            const list = document.getElementById('review-list');
+            list.innerHTML = "";
+
+            questions.forEach((q, idx) => {
+                const userAns = userAnswers[idx];
+                const isCorrect = userAns === q.correctIndex;
+
+                const card = document.createElement('div');
+                card.className = `rounded-2xl p-5 border-2 bg-white shadow-xs ${isCorrect ? 'border-emerald-200' : 'border-rose-200'}`;
+
+                const userAnsLabel = userAns !== null
+                    ? `الخيار رقم (${userAns + 1})`
+                    : "لم يتم الاختيار";
+                const correctAnsLabel = `الخيار رقم (${q.correctIndex + 1})`;
+
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-100">
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-navy-900 text-white text-xs font-extrabold">سؤال ${idx + 1}</span>
+                            <h5 class="font-bold text-slate-800 text-sm sm:text-base">${escapeHtml(q.prompt)}</h5>
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-xs font-extrabold ${isCorrect ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}">
+                            ${isCorrect ? '✓ إجابة صحيحة' : '✕ إجابة خاطئة'}
+                        </span>
+                    </div>
+
+                    ${q.output && q.output.trim() !== "" ? `
+                        <div class="${q.isCodePrompt ? 'code-block' : 'output-box'} bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs sm:text-sm mb-3 text-slate-800">
+                            ${escapeHtml(q.output)}
+                        </div>
+                    ` : ""}
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                        <div class="p-3 rounded-xl ${isCorrect ? 'bg-emerald-50 border border-emerald-200' : 'bg-rose-50 border border-rose-200'}">
+                            <span class="block font-extrabold mb-1 ${isCorrect ? 'text-emerald-800' : 'text-rose-800'}">إجابتكِ: ${userAnsLabel}</span>
+                            ${userAns !== null ? `<pre class="code-block text-xs text-slate-700">${escapeHtml(q.options[userAns])}</pre>` : '<span class="text-slate-500">بدون إجابة</span>'}
+                        </div>
+                        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200">
+                            <span class="block font-extrabold text-emerald-800 mb-1">الإجابة الصحيحة: ${correctAnsLabel}</span>
+                            <pre class="code-block text-xs text-slate-700">${escapeHtml(q.options[q.correctIndex])}</pre>
+                        </div>
+                    </div>
+                `;
+
+                list.appendChild(card);
+            });
+        }
+
+        // ==================== دوال نافذة تعديل الأسئلة والاختيارات ====================
+
+        function showEditorToast(message, type = "success") {
+            const toast = document.getElementById('editor-toast');
+            const msgEl = document.getElementById('editor-toast-msg');
+            msgEl.textContent = message;
+
+            toast.className = type === "success"
+                ? "rounded-xl p-3 text-sm font-bold flex items-center justify-between bg-emerald-50 border border-emerald-300 text-emerald-800"
+                : "rounded-xl p-3 text-sm font-bold flex items-center justify-between bg-rose-50 border border-rose-300 text-rose-800";
+            toast.classList.remove('hidden');
+        }
+
+        function hideEditorToast() {
+            document.getElementById('editor-toast').classList.add('hidden');
+        }
+
+        function toggleResetConfirm(show) {
+            const box = document.getElementById('reset-confirm-box');
+            if (show) {
+                box.classList.remove('hidden');
+            } else {
+                box.classList.add('hidden');
+            }
+        }
+
+        function openEditorModal(indexToLoad = 0) {
+            hideEditorToast();
+            toggleResetConfirm(false);
+
+            const select = document.getElementById('editor-question-select');
+            select.innerHTML = "";
+
+            questions.forEach((q, idx) => {
+                const option = document.createElement('option');
+                option.value = idx;
+                option.textContent = `السؤال ${idx + 1}: ${q.prompt}`;
+                select.appendChild(option);
+            });
+
+            const safeIndex = (indexToLoad >= 0 && indexToLoad < questions.length) ? indexToLoad : 0;
+            select.value = safeIndex;
+            loadQuestionIntoEditor(safeIndex);
+
+            document.getElementById('editor-modal').classList.remove('hidden');
+        }
+
+        function closeEditorModal() {
+            document.getElementById('editor-modal').classList.add('hidden');
+        }
+
+        function loadQuestionIntoEditor(index) {
+            hideEditorToast();
+            toggleResetConfirm(false);
+
+            const q = questions[index];
+            if (!q) return;
+
+            document.getElementById('editor-question-select').value = index;
+            document.getElementById('editor-prompt').value = q.prompt || "";
+            document.getElementById('editor-output').value = q.output || "";
+            document.getElementById('editor-is-code').checked = Boolean(q.isCodePrompt);
+            toggleEditorOutputDirection();
+
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`editor-opt-${i}`).value = q.options[i] || "";
+            }
+
+            const radios = document.getElementsByName('editor-correct');
+            radios.forEach(radio => {
+                radio.checked = parseInt(radio.value) === q.correctIndex;
+            });
+        }
+
+        function toggleEditorOutputDirection() {
+            const isCode = document.getElementById('editor-is-code').checked;
+            const outputTextarea = document.getElementById('editor-output');
+            if (isCode) {
+                outputTextarea.className = "code-block w-full p-3.5 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none text-xs sm:text-sm bg-white";
+            } else {
+                outputTextarea.className = "output-box w-full p-3.5 rounded-xl border border-slate-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 outline-none text-sm font-semibold bg-white";
+            }
+        }
+
+        function saveQuestionEdits() {
+            const index = parseInt(document.getElementById('editor-question-select').value, 10);
+            const promptVal = document.getElementById('editor-prompt').value.trim();
+
+            if (!promptVal) {
+                showEditorToast("يرجى إدخال صيغة رأس السؤال قبل الحفظ.", "error");
+                const bodyEl = document.getElementById('editor-modal-body');
+                if (bodyEl) bodyEl.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+
+            const existingOptionsCount = (questions[index] && Array.isArray(questions[index].options))
+                ? questions[index].options.length
+                : 4;
+
+            const updatedOptions = [];
+            for (let i = 0; i < 4; i++) {
+                const optVal = document.getElementById(`editor-opt-${i}`).value;
+                if (i < existingOptionsCount && (!optVal || optVal.trim() === "")) {
+                    showEditorToast(`يرجى عدم ترك نص الاختيار رقم (${i + 1}) فارغاً.`, "error");
+                    const bodyEl = document.getElementById('editor-modal-body');
+                    if (bodyEl) bodyEl.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
+                if (optVal && optVal.trim() !== "") {
+                    updatedOptions.push(optVal);
+                }
+            }
+
+            if (updatedOptions.length < 2) {
+                showEditorToast("يجب إدخال اختيارين على الأقل للسؤال.", "error");
+                return;
+            }
+
+            let correctIdx = 0;
+            const radios = document.getElementsByName('editor-correct');
+            radios.forEach(radio => {
+                if (radio.checked) {
+                    correctIdx = parseInt(radio.value, 10);
+                }
+            });
+
+            if (correctIdx >= updatedOptions.length) {
+                correctIdx = 0;
+            }
+
+            questions[index] = {
+                ...questions[index],
+                id: index + 1,
+                prompt: promptVal,
+                output: document.getElementById('editor-output').value,
+                isCodePrompt: document.getElementById('editor-is-code').checked,
+                options: updatedOptions,
+                correctIndex: correctIdx
+            };
+
+            let savedToStorage = true;
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(questions));
+            } catch (err) {
+                savedToStorage = false;
+                console.warn("تنبيه: التخزين المحلي غير متاح في هذه البيئة، تم الحفظ في الجلسة الحالية فقط:", err);
+            }
+
+            // تحديث القائمة المنسدلة داخل نافذة التعديل لتعكس النص الجديد
+            const select = document.getElementById('editor-question-select');
+            if (select && select.options[index]) {
+                select.options[index].textContent = `السؤال ${index + 1}: ${promptVal}`;
+            }
+
+            // تحديث واجهة الامتحان ومراجعة الإجابات فوراً
+            if (!document.getElementById('exam-screen').classList.contains('hidden')) {
+                if (currentQuestionIndex === index) {
+                    renderQuestion();
+                }
+                renderNavigator();
+            }
+            if (!document.getElementById('result-screen').classList.contains('hidden')) {
+                renderReviewList();
+            }
+
+            const bodyEl = document.getElementById('editor-modal-body');
+            if (bodyEl) bodyEl.scrollTo({ top: 0, behavior: 'smooth' });
+
+            if (savedToStorage) {
+                showEditorToast(`✓ تم حفظ تعديلات السؤال رقم (${index + 1}) وتحديث الامتحان بنجاح.`, "success");
+            } else {
+                showEditorToast(`✓ تم تطبيق تعديلات السؤال رقم (${index + 1}) على الامتحان الحالي (ملاحظة: المتصفح يمنع التخزين الدائم في وضع المعاينة، يمكنك تحميل نسخة HTML معدلة للاحتفاظ بها).`, "success");
+            }
+        }
+
+        function confirmResetQuestions() {
+            try {
+                localStorage.removeItem(STORAGE_KEY);
+            } catch (err) {
+                console.warn("خطأ أثناء مسح التخزين المحلي:", err);
+            }
+
+            questions = JSON.parse(JSON.stringify(defaultExamQuestions));
+            toggleResetConfirm(false);
+            syncQuestionTotals();
+
+            const currentEditorIdx = parseInt(document.getElementById('editor-question-select').value) || 0;
+            openEditorModal(currentEditorIdx);
+            showEditorToast("✓ تم استعادة جميع الأسئلة والاختيارات الأصلية بنجاح.", "success");
+
+            if (!document.getElementById('exam-screen').classList.contains('hidden')) {
+                renderQuestion();
+                renderNavigator();
+            }
+        }
+
+        // تصدير جميع الأسئلة والإجابات الحالية كملف JSON لنقلها لمتصفح أو جهاز آخر
+        function exportQuestionsJson() {
+            try {
+                const payload = JSON.stringify(questions, null, 2);
+                const blob = new Blob([payload], { type: "application/json;charset=utf-8" });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement("a");
+                link.href = url;
+                link.download = "tofas_exam_5_questions.json";
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+                showEditorToast("✓ تم تصدير ملف الأسئلة والإجابات (JSON). يمكنك استيراده في أي متصفح آخر.", "success");
+            } catch (err) {
+                console.error("خطأ أثناء تصدير ملف JSON:", err);
+                showEditorToast("تعذر تصدير ملف الأسئلة.", "error");
+            }
+        }
+
+        // استيراد ملف الأسئلة والإجابات (JSON) في أي متصفح جديد وحفظه تلقائياً
+        function importQuestionsJson(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    if (!Array.isArray(parsed) || parsed.length === 0) {
+                        showEditorToast("ملف JSON غير صالح: يجب أن يحتوي على مصفوفة من الأسئلة.", "error");
+                        return;
+                    }
+
+                    const isValid = parsed.every(item =>
+                        item &&
+                        typeof item.prompt === "string" &&
+                        Array.isArray(item.options) &&
+                        item.options.length >= 2 &&
+                        typeof item.correctIndex === "number" &&
+                        item.correctIndex >= 0 &&
+                        item.correctIndex < item.options.length
+                    );
+
+                    if (!isValid) {
+                        showEditorToast("بعض بيانات الأسئلة أو الاختيارات أو الإجابات الصحيحة في الملف غير مكتملة.", "error");
+                        return;
+                    }
+
+                    questions = parsed.map((item, idx) => ({
+                        id: idx + 1,
+                        prompt: item.prompt,
+                        output: typeof item.output === "string" ? item.output : "",
+                        isCodePrompt: Boolean(item.isCodePrompt),
+                        options: item.options.slice(0, 4),
+                        correctIndex: item.correctIndex
+                    }));
+
+                    try {
+                        localStorage.setItem(STORAGE_KEY, JSON.stringify(questions));
+                    } catch (storageErr) {
+                        console.warn("تعذر الحفظ في localStorage:", storageErr);
+                    }
+
+                    syncQuestionTotals();
+                    const currentEditorIdx = parseInt(document.getElementById('editor-question-select').value) || 0;
+                    openEditorModal(currentEditorIdx);
+                    showEditorToast("✓ تم استيراد الأسئلة والإجابات وحفظها بنجاح في هذا المتصفح.", "success");
+
+                    if (!document.getElementById('exam-screen').classList.contains('hidden')) {
+                        renderQuestion();
+                        renderNavigator();
+                    }
+                } catch (parseErr) {
+                    console.error("خطأ في قراءة ملف JSON:", parseErr);
+                    showEditorToast("تعذر قراءة ملف JSON. تأكد من سلامة تنسيق الملف.", "error");
+                } finally {
+                    event.target.value = "";
+                }
+            };
+
+            reader.readAsText(file, "utf-8");
+        }
+
+        // نسخ كود مصفوفة defaultExamQuestions لتثبيتها دائماً داخل الكود في أي متصفح
+        function copyPermanentCodeSnippet() {
+            const snippet = `const defaultExamQuestions = ${JSON.stringify(questions, null, 4)};`;
+            try {
+                const tempTextArea = document.createElement("textarea");
+                tempTextArea.value = snippet;
+                tempTextArea.setAttribute("readonly", "");
+                tempTextArea.style.position = "absolute";
+                tempTextArea.style.left = "-9999px";
+                document.body.appendChild(tempTextArea);
+                tempTextArea.select();
+                const copied = document.execCommand("copy");
+                document.body.removeChild(tempTextArea);
+
+                if (copied) {
+                    showEditorToast("✓ تم نسخ كود التثبيت الدائم. للحصول على ملف جاهز مباشرة بدون تعديل يدوي اضغط على زر (تحميل نسخة HTML معدلة).", "success");
+                } else {
+                    showEditorToast("تعذر النسخ التلقائي. استخدم زر (تحميل نسخة HTML معدلة).", "error");
+                }
+            } catch (err) {
+                console.error("خطأ أثناء النسخ:", err);
+                showEditorToast("تعذر نسخ الكود. استخدم زر (تحميل نسخة HTML معدلة).", "error");
+            }
+        }
+
+        // توليد وتحميل ملف HTML جديد بالكامل مدمج بداخله جميع التعديلات ليفتح في أي متصفح أو جهاز
+        function downloadUpdatedHtmlFile() {
+            try {
+                const clonedDoc = document.documentElement.cloneNode(true);
+
+                const editorModalClone = clonedDoc.querySelector('#editor-modal');
+                if (editorModalClone) editorModalClone.classList.add('hidden');
+
+                const submitModalClone = clonedDoc.querySelector('#submit-modal');
+                if (submitModalClone) submitModalClone.classList.add('hidden');
+
+                const startScreenClone = clonedDoc.querySelector('#start-screen');
+                if (startScreenClone) startScreenClone.classList.remove('hidden');
+
+                const examScreenClone = clonedDoc.querySelector('#exam-screen');
+                if (examScreenClone) {
+                    examScreenClone.classList.add('hidden');
+                    examScreenClone.classList.remove('flex');
+                }
+
+                const resultScreenClone = clonedDoc.querySelector('#result-screen');
+                if (resultScreenClone) resultScreenClone.classList.add('hidden');
+
+                const scripts = clonedDoc.querySelectorAll('script');
+                const newStorageKey = `tofas_exam_5_custom_${Date.now()}`;
+                const updatedQuestionsJson = JSON.stringify(questions, null, 12);
+
+                scripts.forEach(script => {
+                    if (script.textContent && script.textContent.includes('const defaultExamQuestions =')) {
+                        let code = script.textContent;
+                        code = code.replace(
+                            /const STORAGE_KEY\s*=\s*['"][^'"]+['"];/,
+                            `const STORAGE_KEY = '${newStorageKey}';`
+                        );
+                        code = code.replace(
+                            /const defaultExamQuestions\s*=\s*\[[\s\S]*?\n\s*\];/,
+                            `const defaultExamQuestions = ${updatedQuestionsJson};`
+                        );
+                        script.textContent = code;
+                    }
+                });
+
+                const fullHtml = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
+                const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = 'tofas_exam_5_updated.html';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+
+                showEditorToast("✓ تم تحميل الملف المعدل (tofas_exam_5_updated.html) بنجاح! افتح هذا الملف في أي متصفح وستظهر تعديلاتك مباشرة.", "success");
+            } catch (err) {
+                console.error("خطأ أثناء توليد ملف HTML المعدل:", err);
+                showEditorToast("حدث خطأ أثناء تحميل النسخة المعدلة.", "error");
+            }
+        }
+    </script>
+
+<script>globalThis.__codexVisualizationInitialGlobals={"statePersistence":"none","stateModelContext":"none","visualizationStyleVariables":{"--accent":"rgb(232, 243, 254)","--accent-foreground":"rgb(44, 103, 197)","--background":"rgb(252, 252, 252)","--border":"rgba(0, 0, 0, 0.1)","--border-strong":"rgba(0, 0, 0, 0.15)","--card":"color-mix(in oklab, rgb(13, 13, 13) 5%, transparent)","--card-foreground":"rgb(13, 13, 13)","--corner-shape":"round","--control-spacing":"12px","--cursor-interaction":"pointer","--destructive":"rgb(146, 59, 15)","--font-mono":"ui-monospace, SFMono-Regular, \"SF Mono\", menlo, consolas, \"Liberation Mono\", monospace","--font-sans":"-apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"","--font-size-base":"16px","--font-weight-normal":"400","--foreground":"rgb(13, 13, 13)","--input":"rgba(0, 0, 0, 0.15)","--muted":"color-mix(in srgb, rgb(13, 13, 13) 10%, transparent)","--muted-foreground":"rgb(143, 143, 143)","--popover":"rgb(255, 255, 255)","--popover-foreground":"rgb(13, 13, 13)","--primary":"rgb(44, 103, 197)","--primary-foreground":"rgb(255, 255, 255)","--radius":"8px","--radius-2xl":"16px","--radius-lg":"8px","--radius-md":"6px","--radius-sm":"4px","--ring":"rgb(1, 105, 204)","--secondary":"rgb(243, 243, 243)","--secondary-foreground":"rgb(13, 13, 13)","--blue":"rgb(2, 133, 255)","--orange":"rgb(251, 106, 34)","--green":"rgb(4, 184, 76)","--red":"rgb(250, 66, 62)","--purple":"rgb(146, 79, 247)","--yellow":"rgb(255, 195, 0)","--visualize-paint-gutter":"0px","--viz-series-1":"rgb(44, 103, 197)","--viz-series-2":"#f2893c","--viz-series-3":"#5ec978","--viz-series-4":"#ea77b0","--viz-series-5":"#9a7aeb","--viz-series-6":"#3db9b0"},"visualizationTheme":"light"};</script>
+<style id="codex-visualization-host-theme">
+:root {}
+</style>
+<script>
+(() => {
+  // Host colors are defaults; later authored styles can give the same names
+  // their own meaning (for example, --muted as a chart's label color).
+  const hostStyles = document.getElementById("codex-visualization-host-theme");
+  const hostStyle = hostStyles.sheet.cssRules[0].style;
+  // Typography, geometry and interaction cursors still follow the host.
+  const styleForProperty = (property) =>
+    /^--(?:font-|radius|corner-shape$|control-spacing$|cursor-interaction$|icon-size$|page-content-inline-inset$|page-header-clearance$|text-page-body$|visualize-paint-gutter$)/.test(property)
+      ? document.documentElement.style
+      : hostStyle;
+  const initialGlobals =
+    globalThis.__codexVisualizationInitialGlobals ?? globalThis.openai;
+  delete globalThis.__codexVisualizationInitialGlobals;
+  if (initialGlobals?.statePersistence != null) {
+    globalThis.openai ??= {};
+    globalThis.openai.statePersistence = initialGlobals.statePersistence;
+    globalThis.openai.stateModelContext = initialGlobals.stateModelContext ?? "none";
+  }
+  if (!false) {
+    return;
+  }
+  let appliedProperties = [];
+  const applyHostStyleVariables = (styleVariables) => {
+    if (styleVariables == null || typeof styleVariables !== "object") {
+      return;
+    }
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-inline-inset", typeof styleVariables["--page-content-inline-inset"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-header", typeof styleVariables["--page-header-clearance"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-live", typeof styleVariables["--font-line-height-base"] === "string",
+    );
+    for (const property of appliedProperties) {
+      styleForProperty(property).removeProperty(property);
+    }
+    appliedProperties = [];
+    for (const [property, value] of Object.entries(styleVariables)) {
+      if (property.startsWith("--") && typeof value === "string") {
+        styleForProperty(property).setProperty(property, value);
+        appliedProperties.push(property);
+      }
+    }
+  };
+
+  const syncHostStyles = (globals) => {
+    applyHostStyleVariables(globals?.visualizationStyleVariables);
+    if (globals?.visualizationTheme != null) {
+      hostStyles.dataset.visualizationTheme = globals.visualizationTheme;
+    }
+    const sandboxDocument = globalThis.frameElement?.ownerDocument;
+    if (sandboxDocument != null && globals?.visualizationTheme != null) {
+      let colorSchemeMeta = sandboxDocument.querySelector(
+        'meta[name="color-scheme"]',
+      );
+      if (colorSchemeMeta == null) {
+        colorSchemeMeta = sandboxDocument.createElement("meta");
+        colorSchemeMeta.name = "color-scheme";
+        sandboxDocument.head.appendChild(colorSchemeMeta);
+      }
+      colorSchemeMeta.content = globals.visualizationTheme;
+      sandboxDocument.documentElement.style.colorScheme =
+        globals.visualizationTheme;
+      // Paint the host surface behind transparent saved visualization documents.
+      sandboxDocument.documentElement.style.backgroundColor =
+        hostStyle.getPropertyValue("--background");
+    }
+  };
+
+  syncHostStyles(initialGlobals);
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    syncHostStyles(event.detail?.globals);
+  });
+})();
+</script>
+
+
+
+
+
+
+<script>
+(() => {
+  const reportEnvironmentError = (value) => {
+    const error = value instanceof Error ? value : new Error(String(value));
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_error__",
+        {
+          message: error.message,
+          name: error.name,
+          stack: error.stack,
+        },
+      )
+      .catch(() => {});
+  };
+  const scriptSourceForRepair = (source) => {
+    if (!source) { return ""; }
+    try {
+      const base = new globalThis.URL("https://visualization.invalid/");
+      const url = new globalThis.URL(source, base);
+      if (url.protocol !== "http:" && url.protocol !== "https:") {
+        return url.protocol;
+      }
+      url.username = "";
+      url.password = "";
+      url.search = "";
+      url.hash = "";
+      if (url.origin === base.origin && !source.startsWith("//")) {
+        return url.pathname;
+      }
+      return url.href;
+    } catch {
+      return "";
+    }
+  };
+
+  globalThis.addEventListener("error", (event) => {
+    if (event.target?.localName === "script") {
+      // A script's own onerror may render a fallback or load an alternative.
+      // Let that handler run; failures it throws still reach the global error path.
+      const handlesError = typeof event.target.onerror === "function";
+      globalThis.queueMicrotask(() => {
+        if (!handlesError && !event.defaultPrevented) {
+          const source = scriptSourceForRepair(
+            event.target.getAttribute("src")?.trim().slice(0, 2048),
+          );
+          const error = new Error(source
+            ? "Visualization script could not be loaded: " + source
+            : "Visualization script could not be loaded");
+          error.name = "VisualizationScriptLoadError";
+          reportEnvironmentError(error);
+        }
+      });
+    } else if (event.target === globalThis) {
+      // The browser defers resize notifications to another frame; no script threw.
+      if (event.error == null && (
+        event.message === "ResizeObserver loop completed with undelivered notifications." ||
+        event.message === "ResizeObserver loop limit exceeded"
+      )) {
+        return;
+      }
+      reportEnvironmentError(event.error ?? event.message);
+    }
+  }, true);
+  globalThis.addEventListener("unhandledrejection", (event) => {
+    reportEnvironmentError(event.reason);
+  });
+})();
+</script>
+<script id="codex-visualization-variants">
+(() => {
+  let previousSnapshot = "[]";
+  let roots = [];
+  const report = () => {
+    roots = Array.from(
+      document.querySelectorAll(".viz-carousel[data-active-variant]"),
+    ).slice(0, 32);
+    const selectedVariants = roots.flatMap((root, carousel) => {
+      const variant = root.dataset.activeVariant;
+      const label = root.getAttribute("aria-label")?.slice(0, 256);
+      return variant ? [{
+        carousel,
+        ...(label == null ? {} : { label }),
+        variant: variant.slice(0, 256),
+      }] : [];
+    });
+    const snapshot = JSON.stringify(selectedVariants);
+    if (snapshot !== previousSnapshot) {
+      previousSnapshot = snapshot;
+      void globalThis.openai.callTool("__codex_visualization_annotations__", {
+        type: "variants",
+        selectedVariants,
+      }).catch(() => {});
+    }
+  };
+  const observer = new MutationObserver((records) => {
+    if (records.some((record) => record.type === "attributes") || roots.some((root) => !root.isConnected)) {
+      report();
+    }
+  });
+  observer.observe(document, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-active-variant"],
+  });
+  report();
+  globalThis.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+})();
+</script>
+<script>
+(() => {
+  const selectorInRoot = (target, root) => {
+    const parts = [];
+    for (let element = target; element != null && parts.length < 64; element = element.parentElement) {
+      const id = element.id && globalThis.CSS?.escape?.(element.id);
+      if (id && id.length <= 256) {
+        const selector = ["#" + id, ...parts].join(" > ");
+        const matches = root.querySelectorAll(selector);
+        if (matches.length === 1 && matches[0] === target) {
+          return selector;
+        }
+      }
+      let index = 1;
+      for (let sibling = element.previousElementSibling; sibling != null; sibling = sibling.previousElementSibling) {
+        if (sibling.localName === element.localName) { index += 1; }
+      }
+      const tag = globalThis.CSS?.escape?.(element.localName) ?? element.localName;
+      parts.unshift(tag + ":nth-of-type(" + index + ")");
+      if (parts.join(" > ").length > 1024) { return null; }
+      if (element.parentElement == null) {
+        const selector = parts.join(" > ");
+        const matches = root.querySelectorAll(selector);
+        return matches.length === 1 && matches[0] === target ? selector : null;
+      }
+    }
+    return null;
+  };
+  const describeTarget = (element) => {
+    if (element == null || !element.isConnected) { return undefined; }
+    const tagName = element.localName.toLowerCase();
+    if (!/^[a-z][a-z0-9-]{0,63}$/.test(tagName)) { return undefined; }
+    const parts = [];
+    let current = element;
+    for (let depth = 0; depth < 16; depth += 1) {
+      const root = current.getRootNode();
+      const selector = selectorInRoot(current, root);
+      if (selector == null) { return undefined; }
+      parts.unshift(selector);
+      if (root === document) {
+        const selector = parts.length === 1 ? parts[0] : "shadow:" + parts.join(">>>");
+        if (selector.length > 1024) { return undefined; }
+        const label = (element.getAttribute("aria-label") || element.getAttribute("title") || "")
+          .replace(/[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069]/gu, " ")
+          .replace(/\s+/g, " ").trim().slice(0, 160);
+        return { selector, tagName, ...(label ? { label } : {}) };
+      }
+      if (!(root instanceof ShadowRoot) || root.mode !== "open") { return undefined; }
+      current = root.host;
+    }
+    return undefined;
+  };
+  let previousSnapshot = JSON.stringify({ isHovering: false });
+  const reportHover = (event, isHovering, isTouch = false, target) => {
+    const report = isTouch
+      ? { isHovering: false, pointerType: "touch" }
+      : { isHovering, ...(isHovering && target != null ? { target } : {}) };
+    const snapshot = JSON.stringify(report);
+    if (snapshot === previousSnapshot) {
+      return;
+    }
+    previousSnapshot = snapshot;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_hover__",
+        { ...report, eventTime: globalThis.performance.timeOrigin + event.timeStamp },
+      )
+      .catch(() => {});
+  };
+
+  let hoveredElement;
+  let isTouchHover = false;
+  let latestHover = null;
+  let latestResetTime = 0;
+  const handlePointerHover = (event) => {
+    const isTouch = event.pointerType === "touch";
+    const element = isTouch ? undefined : event.composedPath().find((element) => element instanceof Element);
+    latestHover = { event, element, isTouch };
+    if (event.type === "pointermove" && element === hoveredElement && isTouch === isTouchHover) {
+      return;
+    }
+    hoveredElement = element;
+    isTouchHover = isTouch;
+    reportHover(event, !isTouch, isTouch, isTouch ? undefined : describeTarget(element));
+  };
+  const clearHover = (event) => {
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    reportHover(event, false);
+  };
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    const resetTime = event.detail?.globals?.visualizationHoverReset;
+    if (typeof resetTime !== "number" || !Number.isFinite(resetTime) || resetTime <= latestResetTime) {
+      return;
+    }
+    latestResetTime = resetTime;
+    const latest = latestHover;
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    previousSnapshot = JSON.stringify({ isHovering: false });
+    // A host-observed exit can arrive after the pointer has already reentered.
+    if (latest != null && globalThis.performance.timeOrigin + latest.event.timeStamp > resetTime) {
+      latestHover = latest;
+      hoveredElement = latest.element;
+      isTouchHover = latest.isTouch;
+      reportHover(latest.event, !latest.isTouch, latest.isTouch,
+        latest.isTouch ? undefined : describeTarget(latest.element));
+    }
+  });
+  globalThis.addEventListener("pointerover", handlePointerHover, { capture: true });
+  // Moves between descendants in one shadow root do not emit pointerover outside
+  // that root. The identity guard avoids selector work while a target is unchanged.
+  globalThis.addEventListener("pointermove", handlePointerHover, { capture: true });
+  globalThis.addEventListener(
+    "pointerout",
+    (event) => {
+      if (event.pointerType !== "touch" && event.relatedTarget == null) {
+        clearHover(event);
+      }
+    },
+    { capture: true },
+  );
+  globalThis.addEventListener("pagehide", clearHover);
+})();
+</script>
+<script>
+(() => {
+  const report = (tool, args) => void globalThis.openai.callTool(tool, args).catch(() => {});
+  const reportInput = (method) => report("__codex_inline_visualization_input__", { method });
+  globalThis.addEventListener("pointerdown", () => reportInput("pointer"), { capture: true });
+  globalThis.addEventListener("keydown", (event) => {
+    if (!event.isComposing && event.key !== "Shift" && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      reportInput(["Tab","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key) ? "keyboard-navigation" : "keyboard");
+    }
+  }, { capture: true });
+
+  const bubbledClicks = new WeakSet();
+  globalThis.addEventListener("click", (event) => bubbledClicks.add(event));
+  globalThis.addEventListener("click", (event) => {
+    // Capture the path before a control can remove itself. Custom delegated
+    // controls can opt in with data-visualization-interactive.
+    const elements = event.composedPath().filter((target) => target instanceof Element);
+    const control = elements.find((element) => element.matches("button, input, select, textarea, label, summary, a[href],\naudio[controls], video[controls], [onclick], [data-visualization-interactive],\n[contenteditable]:not([contenteditable=\"false\"]), [role~=\"button\"], [role~=\"checkbox\"],\n[role~=\"combobox\"], [role~=\"gridcell\"], [role~=\"link\"], [role~=\"listbox\"], [role~=\"menuitem\"],\n[role~=\"menuitemcheckbox\"], [role~=\"menuitemradio\"], [role~=\"option\"], [role~=\"radio\"],\n[role~=\"scrollbar\"], [role~=\"searchbox\"], [role~=\"slider\"], [role~=\"spinbutton\"],\n[role~=\"switch\"], [role~=\"tab\"], [role~=\"textbox\"], [role~=\"treeitem\"]"));
+    const widgetControl = event.isTrusted && control != null &&
+      !control.matches('img, [role~="img"]') &&
+      !elements.some((element) => element.matches('a[href], [role~="link"]'));
+    const isInteractiveTarget = control != null || elements.some((element) =>
+      element.hasAttribute("tabindex") && element.tabIndex >= 0) ||
+      (elements[0] != null && getComputedStyle(elements[0]).cursor === "pointer");
+    // Picking a Design target cancels native focus and can leave Escape in the wrapper.
+    if (event.isTrusted && event.button === 0 && globalThis.openai?.visualizationAnnotation?.active &&
+      globalThis.frameElement?.ownerDocument.hasFocus() && !document.hasFocus()) {
+      globalThis.focus();
+    }
+    // Use a task, not a microtask: native dispatch can run microtasks between
+    // listeners. Propagation flags are reset when dispatch finishes:
+    // https://dom.spec.whatwg.org/#concept-event-dispatch
+    globalThis.setTimeout(() => report("__codex_inline_visualization_click__", {
+      ...(widgetControl ? {widgetControl: true} : {}),
+      isInteractive: isInteractiveTarget || event.defaultPrevented ||
+        (event.bubbles && !bubbledClicks.has(event)),
+    }), 0);
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  const handlesArrows = (element) => element.matches('input, textarea, select, [role="slider"], [role="spinbutton"], [role="combobox"], [role="listbox"], [role="grid"], [role="tree"], [role="tablist"], [role="menu"]') ||
+    (element.scrollWidth > element.clientWidth && ["auto", "scroll"].includes(globalThis.getComputedStyle(element).overflowX));
+  globalThis.addEventListener("keydown", (event) => {
+    if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey ||
+      event.shiftKey || !["ArrowLeft", "ArrowRight", "Escape"].includes(event.key)) {
+      return;
+    }
+    const elements = event.composedPath().filter((node) => node instanceof HTMLElement);
+    if (event.key !== "Escape" && (globalThis.openai?.displayMode !== "fullscreen" ||
+      elements[0]?.matches(":read-write") || elements.some(handlesArrows))) { return; }
+    // Let the widget handle the key before forwarding it across the sandbox.
+    globalThis.setTimeout(() => {
+      if (!event.defaultPrevented && globalThis.openai?.displayMode === "fullscreen") {
+        void globalThis.openai.callTool("__codex_inline_visualization_preview_key__", {
+          key: event.key,
+        }).catch(() => {});
+      }
+    }, 0);
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const tickets = new WeakMap();
+  globalThis[Symbol.for("openai.visualize.readiness")] = {
+    awaitReady(host) {
+      const ticket = { done: false };
+      tickets.set(host, ticket);
+      this.onChange?.();
+      return ticket;
+    },
+    ready(ticket) {
+      ticket.done = true;
+      this.onChange?.();
+    },
+    canReveal(host) {
+      const ticket = tickets.get(host);
+      if (ticket == null) return false;
+      // A closed panel needs its controls before it can draw.
+      return ticket.done || (host.clientWidth === 0 &&
+        Array.from(document.querySelectorAll("button, input, select, textarea, label, summary, a[href],\naudio[controls], video[controls], [onclick], [data-visualization-interactive],\n[contenteditable]:not([contenteditable=\"false\"]), [role~=\"button\"], [role~=\"checkbox\"],\n[role~=\"combobox\"], [role~=\"gridcell\"], [role~=\"link\"], [role~=\"listbox\"], [role~=\"menuitem\"],\n[role~=\"menuitemcheckbox\"], [role~=\"menuitemradio\"], [role~=\"option\"], [role~=\"radio\"],\n[role~=\"scrollbar\"], [role~=\"searchbox\"], [role~=\"slider\"], [role~=\"spinbutton\"],\n[role~=\"switch\"], [role~=\"tab\"], [role~=\"textbox\"], [role~=\"treeitem\"]"))
+          .some((control) => control.offsetHeight > 0));
+    },
+  };
+})();
+</script>
+
+
+
+
+
+
+
+<script>
+(() => {
+  const contentRange = document.createRange();
+  let waitingForStreamRoot = false ? document.querySelector("main") : null;
+  const readiness = Symbol.for("openai.visualize.readiness");
+  const mounts = globalThis[readiness];
+  const hosts = Array.from(document.querySelectorAll("[data-visualize-await-ready]"));
+  let awaitingReady = mounts != null && hosts.length > 0;
+  if (!awaitingReady) delete globalThis[readiness];
+  const markStreamReady = () => {
+    waitingForStreamRoot = null;
+    globalThis.removeEventListener("openai:set_globals", onStreamGlobals);
+    void globalThis.openai.callTool("__codex_inline_visualization_ready__", {}).catch(() => {});
+  };
+  const onStreamGlobals = (event) => {
+    const update = event.detail?.globals?.__appBlockStream;
+    if (update?.isFinal) {
+      markStreamReady();
+    } else if (update != null) {
+      scheduleHeightReport();
+    }
+  };
+  const measureChild = (child, bodyStyle) => {
+    const rect = child.getBoundingClientRect();
+    // Child margins can collapse above the root without adding to its height.
+    // The host adds body padding separately.
+    return Math.max(child.scrollHeight, rect.height) + Math.max(
+      0,
+      rect.top - document.body.getBoundingClientRect().top - parseFloat(bodyStyle.paddingTop),
+    );
+  };
+  let previousMeasurement = null;
+  let lastReportedHeight;
+  let heightReportTimer = null;
+  const reportHeight = () => {
+    if (awaitingReady && hosts.some((host) => host.isConnected && !mounts.canReveal(host))) return;
+    const bodyChildren = Array.from(document.body.children).filter(
+      (element) =>
+        element.tagName !== "SCRIPT" &&
+        element.tagName !== "STYLE" &&
+        element.getAttribute("role") !== "tooltip",
+    );
+    const bodyStyle = globalThis.getComputedStyle(document.body);
+    const viewportWidth = globalThis.innerWidth;
+    const gutter = 2 * parseFloat(bodyStyle.getPropertyValue("--visualize-paint-gutter"));
+    // Follow the host inset even when the guest adds its own body padding.
+    const pageInset = parseFloat(bodyStyle.getPropertyValue("--page-content-inline-inset"));
+    const inlinePadding = Number.isFinite(pageInset) ? 2 * pageInset : gutter;
+    const contentWidth = Math.max(0, Math.round(viewportWidth - (
+      Number.isFinite(inlinePadding) ? inlinePadding : parseFloat(bodyStyle.paddingLeft) + parseFloat(bodyStyle.paddingRight)
+    )));
+    let contentHeight;
+    if (bodyChildren.length === 0) {
+      contentRange.selectNodeContents(document.body);
+      contentHeight = contentRange.getBoundingClientRect().height;
+    } else if (bodyChildren.length === 1) {
+      contentHeight = measureChild(bodyChildren[0], bodyStyle);
+    } else {
+      const bodyTop = document.body.getBoundingClientRect().top;
+      contentHeight = Math.max(
+        ...bodyChildren.map(
+          (bodyChild) => bodyChild.getBoundingClientRect().bottom - bodyTop,
+        ),
+      );
+    }
+    if (awaitingReady && (contentHeight <= 0 || contentWidth <= 0)) return;
+    // A short first line is drawable before the chart is tall enough for a graphical preview.
+    // Check before deduplicating height: text can arrive inside a fixed-height empty box.
+    if (waitingForStreamRoot != null && contentWidth > 0 && (
+      contentHeight >= 32 ||
+      (contentHeight > 0 && waitingForStreamRoot.innerText.trim() !== "")
+    )) {
+      markStreamReady();
+    }
+    const viewportHeight = globalThis.innerHeight;
+    const previous = previousMeasurement;
+    const sameWidth = viewportWidth === previous?.viewportWidth && contentWidth === previous.contentWidth;
+    // At fractional zoom, innerHeight and CSS heights can round a pixel apart.
+    const matchesViewport = (height) => Math.abs(height - viewportHeight) <= 1;
+    const root = bodyChildren.length === 1 ? bodyChildren[0] : null;
+    const minimum = root && parseFloat(globalThis.getComputedStyle(root).minHeight);
+    let initialMinimum = matchesViewport(minimum) ? minimum : null;
+    let tracksViewportHeight = false;
+    if (
+      lastReportedHeight > 0 &&
+      initialMinimum != null &&
+      root === previous?.root &&
+      previous.initialMinimum != null
+    ) {
+      // Keep the same minimum while waiting for the host to resize the frame
+      // and when it acknowledges our height with the paint gutter added.
+      if (gutter > 0 && (
+        viewportHeight === previous.viewportHeight ||
+        matchesViewport(Math.ceil(lastReportedHeight) + gutter)
+      )) {
+        initialMinimum = previous.initialMinimum;
+        // A width-based minimum can match the viewport during a drag. Wait
+        // for a height-only resize before treating the match as feedback.
+        tracksViewportHeight = previous.tracksViewportHeight ||
+          (sameWidth && !matchesViewport(previous.viewportHeight));
+      }
+    }
+    previousMeasurement = {
+      contentHeight, contentWidth, viewportHeight, viewportWidth, root, initialMinimum, tracksViewportHeight,
+    };
+
+    // Measure wrapped content at the original minimum. Also correct any
+    // growth reported before the first height-only resize.
+    if (tracksViewportHeight && !matchesViewport(initialMinimum) && matchesViewport(contentHeight)) {
+      if (sameWidth && (previous.tracksViewportHeight || previous.viewportHeight === initialMinimum)) {
+        return;
+      }
+      const authoredStyle = root.getAttribute("style");
+      root.setAttribute("style", root.style.cssText + " min-height: " + initialMinimum + "px !important;");
+      try {
+        contentHeight = measureChild(root, bodyStyle);
+      } finally {
+        if (authoredStyle == null) {
+          root.removeAttribute("style");
+        } else {
+          root.setAttribute("style", authoredStyle);
+        }
+      }
+      if (sameWidth && contentHeight === lastReportedHeight) {
+        return;
+      }
+    } else if (
+      sameWidth &&
+      contentHeight - previous.contentHeight === viewportHeight - previous.viewportHeight
+    ) {
+      return;
+    }
+    lastReportedHeight = contentHeight;
+    // Close registration at the first complete measurement. Later mounts
+    // resize normally, including while this report is in flight.
+    const reveal = awaitingReady;
+    if (reveal) {
+      awaitingReady = false;
+      mounts.onChange = null;
+      delete globalThis[readiness];
+    }
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_height__",
+        { height: contentHeight, width: contentWidth },
+      )
+      .then(() => {
+        // Both hosts reveal the last height they received.
+        if (reveal) {
+          return globalThis.openai.callTool("__codex_inline_visualization_ready__", {});
+        }
+      })
+      .catch(() => {});
+  };
+  const scheduleHeightReport = () => {
+    if (heightReportTimer != null) {
+      return;
+    }
+    // Offscreen frames can suspend animation callbacks while their content loads.
+    heightReportTimer = globalThis.setTimeout(() => {
+      heightReportTimer = null;
+      reportHeight();
+    }, 0);
+  };
+
+  if (awaitingReady) mounts.onChange = scheduleHeightReport;
+  const resizeObserver = new ResizeObserver(scheduleHeightReport);
+  const observeBodyChildren = () => {
+    for (const element of document.body.children) {
+      resizeObserver.observe(element);
+    }
+  };
+  resizeObserver.observe(document.body);
+  observeBodyChildren();
+  new MutationObserver(() => {
+    observeBodyChildren();
+    scheduleHeightReport();
+  }).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["style", "class", "height", "width"],
+  });
+  globalThis.addEventListener("resize", scheduleHeightReport);
+  if (waitingForStreamRoot != null) {
+    globalThis.addEventListener("openai:set_globals", onStreamGlobals);
+    if (globalThis.openai?.__appBlockStream?.isFinal) {
+      markStreamReady();
+    }
+  }
+  reportHeight();
+})();
+</script>
+<style>
+html, body {
+  scrollbar-width: none !important;
+  
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none !important; }
+</style>
+
+</body></html>
